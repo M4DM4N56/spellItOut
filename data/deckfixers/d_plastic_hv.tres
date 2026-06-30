@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://xdriy6g0i6on"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_lspug"]
+[ext_resource type="Script" uid="uid://dfa61gocieot4" path="res://scripts/upgrades/effects/effect_set_letter_tags.gd" id="2_ap4py"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_ijq37"]
+
+[sub_resource type="Resource" id="Resource_g0ld5"]
+script = ExtResource("2_ap4py")
+letter = "H"
+metadata/_custom_type_script = "uid://dfa61gocieot4"
+
+[sub_resource type="Resource" id="Resource_eiv3o"]
+script = ExtResource("2_ap4py")
+letter = "V"
+metadata/_custom_type_script = "uid://dfa61gocieot4"
+
+[resource]
+script = ExtResource("2_ijq37")
+id = "d_plastic_hv"
+title = "Plastic HV"
+description = "Turn all H and V tiles plastic
+
+Plastic tiles score x1.25 points when held in hand"
+kind = 1
+effects = Array[ExtResource("1_lspug")]([SubResource("Resource_g0ld5"), SubResource("Resource_eiv3o")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://dgc64vr8hmph0"]
+
+[ext_resource type="Texture2D" uid="uid://ce1y5grfx81wb" path="res://arts/assets/background_checkered_green.png" id="1_co4ia"]
+[ext_resource type="Script" uid="uid://b6g6mk700qrqi" path="res://scripts/managers/bg_effect.gd" id="2_saoy7"]
+[ext_resource type="Texture2D" uid="uid://tfky6ebsvfvx" path="res://arts/assets/background_transparent_layer.png" id="3_saoy7"]
+[ext_resource type="Script" uid="uid://c15t5q358ems5" path="res://scripts/managers/bg_effect_transparent.gd" id="4_ur5ux"]
+
+[node name="BackgroundLayer" type="CanvasLayer" unique_id=1851321221]
+layer = -10
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=773906097]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("1_co4ia")
+stretch_mode = 1
+script = ExtResource("2_saoy7")
+metadata/_edit_use_anchors_ = true
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=2011299150]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("3_saoy7")
+stretch_mode = 1
+script = ExtResource("4_ur5ux")
+metadata/_edit_use_anchors_ = true

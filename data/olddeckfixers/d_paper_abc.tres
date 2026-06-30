@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://cxb6k54uuj21f"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_ukft2"]
+[ext_resource type="Script" uid="uid://dfa61gocieot4" path="res://scripts/upgrades/effects/effect_set_letter_tags.gd" id="2_dnpgi"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_ob33y"]
+
+[sub_resource type="Resource" id="Resource_k2r60"]
+script = ExtResource("2_dnpgi")
+tag = "paper"
+metadata/_custom_type_script = "uid://dfa61gocieot4"
+
+[sub_resource type="Resource" id="Resource_8c34a"]
+script = ExtResource("2_dnpgi")
+letter = "B"
+tag = "paper"
+metadata/_custom_type_script = "uid://dfa61gocieot4"
+
+[sub_resource type="Resource" id="Resource_ul6nj"]
+script = ExtResource("2_dnpgi")
+letter = "C"
+tag = "paper"
+metadata/_custom_type_script = "uid://dfa61gocieot4"
+
+[resource]
+script = ExtResource("2_ob33y")
+id = "d_paper_abc"
+title = "Paper ABC"
+description = "Turn all A, B, and C tiles paper."
+kind = 1
+effects = Array[ExtResource("1_ukft2")]([SubResource("Resource_k2r60"), SubResource("Resource_8c34a"), SubResource("Resource_ul6nj")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://c7lw5m1w6fe4e"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_btdis"]
+[ext_resource type="Script" uid="uid://d1l0vekmf34re" path="res://scripts/upgrades/effects/effect_adjust_letter_count.gd" id="2_3lgf1"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_rl6as"]
+
+[sub_resource type="Resource" id="Resource_kllut"]
+script = ExtResource("2_3lgf1")
+letter = "K"
+delta = 2
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[sub_resource type="Resource" id="Resource_pah64"]
+script = ExtResource("2_3lgf1")
+letter = "G"
+delta = 2
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[resource]
+script = ExtResource("2_rl6as")
+id = "d_add_kg"
+title = "Add 2 KG"
+description = "Add +2 K tiles and +2 G tiles to your deck"
+kind = 1
+effects = Array[ExtResource("1_btdis")]([SubResource("Resource_kllut"), SubResource("Resource_pah64")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

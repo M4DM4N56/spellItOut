@@ -1,0 +1,41 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://c7shjrr5mdpbm"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_kwvp0"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_ccvuv"]
+[ext_resource type="Script" uid="uid://drikpr5qpr35d" path="res://scripts/upgrades/passive_condition.gd" id="2_csanr"]
+[ext_resource type="Script" uid="uid://hslddf8a6lov" path="res://scripts/passives/conditions/cond_word_has_letter_at_least.gd" id="3_u7ywn"]
+[ext_resource type="Script" uid="uid://nrkjnn4ti51t" path="res://scripts/upgrades/passive_effect.gd" id="4_753gr"]
+[ext_resource type="Script" uid="uid://h0c244sf5chl" path="res://scripts/passives/effects/eff_mul_const.gd" id="5_awir0"]
+[ext_resource type="Script" uid="uid://btk8y63doeisp" path="res://scripts/upgrades/rule_conditional.gd" id="6_jt63t"]
+[ext_resource type="Script" uid="uid://ocl2j7aqlaf6" path="res://scripts/upgrades/effects/effect_add_passive_rule.gd" id="7_ekxjq"]
+
+[sub_resource type="Resource" id="Resource_7ia7r"]
+script = ExtResource("3_u7ywn")
+metadata/_custom_type_script = "uid://hslddf8a6lov"
+
+[sub_resource type="Resource" id="Resource_j5c2e"]
+script = ExtResource("5_awir0")
+factor = 3.0
+metadata/_custom_type_script = "uid://h0c244sf5chl"
+
+[sub_resource type="Resource" id="Resource_3yyn8"]
+script = ExtResource("6_jt63t")
+conditions = Array[ExtResource("2_csanr")]([SubResource("Resource_7ia7r")])
+effects = Array[ExtResource("4_753gr")]([SubResource("Resource_j5c2e")])
+id = "p_three_count_add"
+display_name = "Triplets"
+description = "If the scoring word contains the same letter three times, x3 score."
+metadata/_custom_type_script = "uid://btk8y63doeisp"
+
+[sub_resource type="Resource" id="Resource_fddet"]
+script = ExtResource("7_ekxjq")
+rule = SubResource("Resource_3yyn8")
+metadata/_custom_type_script = "uid://ocl2j7aqlaf6"
+
+[resource]
+script = ExtResource("2_ccvuv")
+id = "p_three_count_add"
+title = "Triplets"
+description = "If the scoring word contains the same letter three times, x3 score."
+effects = Array[ExtResource("1_kwvp0")]([SubResource("Resource_fddet")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

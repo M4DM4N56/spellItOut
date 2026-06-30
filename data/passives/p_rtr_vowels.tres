@@ -1,0 +1,41 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://dm4qekrp103v6"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_bu3rb"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_8vhin"]
+[ext_resource type="Script" uid="uid://drikpr5qpr35d" path="res://scripts/upgrades/passive_condition.gd" id="2_f2vfa"]
+[ext_resource type="Script" uid="uid://cqe2tvjfim8w8" path="res://scripts/passives/conditions/cond_letter_is_vowel.gd" id="3_ga3ri"]
+[ext_resource type="Script" uid="uid://nrkjnn4ti51t" path="res://scripts/upgrades/passive_effect.gd" id="4_n5n0e"]
+[ext_resource type="Script" uid="uid://biuof62dlxlho" path="res://scripts/passives/effects/eff_rtr_tile.gd" id="5_ylunl"]
+[ext_resource type="Script" uid="uid://btk8y63doeisp" path="res://scripts/upgrades/rule_conditional.gd" id="6_f6o2n"]
+[ext_resource type="Script" uid="uid://ocl2j7aqlaf6" path="res://scripts/upgrades/effects/effect_add_passive_rule.gd" id="7_s3a3f"]
+
+[sub_resource type="Resource" id="Resource_fl6q3"]
+script = ExtResource("3_ga3ri")
+metadata/_custom_type_script = "uid://cqe2tvjfim8w8"
+
+[sub_resource type="Resource" id="Resource_orjw6"]
+script = ExtResource("5_ylunl")
+metadata/_custom_type_script = "uid://biuof62dlxlho"
+
+[sub_resource type="Resource" id="Resource_siux5"]
+script = ExtResource("6_f6o2n")
+conditions = Array[ExtResource("2_f2vfa")]([SubResource("Resource_fl6q3")])
+effects = Array[ExtResource("4_n5n0e")]([SubResource("Resource_orjw6")])
+id = "p_rtr_vowels"
+display_name = "Double Up"
+description = "Retrigger vowels"
+hook = 1
+metadata/_custom_type_script = "uid://btk8y63doeisp"
+
+[sub_resource type="Resource" id="Resource_fd4jt"]
+script = ExtResource("7_s3a3f")
+rule = SubResource("Resource_siux5")
+metadata/_custom_type_script = "uid://ocl2j7aqlaf6"
+
+[resource]
+script = ExtResource("2_8vhin")
+id = "p_rtr_vowels"
+title = "Double Up"
+description = "Retrigger vowels"
+effects = Array[ExtResource("1_bu3rb")]([SubResource("Resource_fd4jt")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

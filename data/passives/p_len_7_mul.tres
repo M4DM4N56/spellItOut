@@ -1,0 +1,43 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://d35k5c8ogd6j6"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_7uegy"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_cblyp"]
+[ext_resource type="Script" uid="uid://drikpr5qpr35d" path="res://scripts/upgrades/passive_condition.gd" id="2_ft1tt"]
+[ext_resource type="Script" uid="uid://covbtbh6jygc7" path="res://scripts/passives/conditions/cond_word_len_equals.gd" id="3_c6esm"]
+[ext_resource type="Script" uid="uid://nrkjnn4ti51t" path="res://scripts/upgrades/passive_effect.gd" id="4_02l6w"]
+[ext_resource type="Script" uid="uid://h0c244sf5chl" path="res://scripts/passives/effects/eff_mul_const.gd" id="5_duf1w"]
+[ext_resource type="Script" uid="uid://btk8y63doeisp" path="res://scripts/upgrades/rule_conditional.gd" id="6_xas1g"]
+[ext_resource type="Script" uid="uid://ocl2j7aqlaf6" path="res://scripts/upgrades/effects/effect_add_passive_rule.gd" id="7_h71g7"]
+
+[sub_resource type="Resource" id="Resource_07npu"]
+script = ExtResource("3_c6esm")
+length = 7
+metadata/_custom_type_script = "uid://covbtbh6jygc7"
+
+[sub_resource type="Resource" id="Resource_oqyut"]
+script = ExtResource("5_duf1w")
+factor = 3.0
+metadata/_custom_type_script = "uid://h0c244sf5chl"
+
+[sub_resource type="Resource" id="Resource_ci18v"]
+script = ExtResource("6_xas1g")
+conditions = Array[ExtResource("2_ft1tt")]([SubResource("Resource_07npu")])
+effects = Array[ExtResource("4_02l6w")]([SubResource("Resource_oqyut")])
+id = "p_len_7_mul"
+display_name = "7 letters"
+description = "x3 score if the word is exactly 7 letters long"
+metadata/_custom_type_script = "uid://btk8y63doeisp"
+
+[sub_resource type="Resource" id="Resource_on77e"]
+script = ExtResource("7_h71g7")
+rule = SubResource("Resource_ci18v")
+metadata/_custom_type_script = "uid://ocl2j7aqlaf6"
+
+[resource]
+script = ExtResource("2_cblyp")
+id = "p_len_7_mul"
+title = "7 letters"
+description = "x3 score if the word is exactly 7 letters long"
+rarity = 1
+effects = Array[ExtResource("1_7uegy")]([SubResource("Resource_on77e")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

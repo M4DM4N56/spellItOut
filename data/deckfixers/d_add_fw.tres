@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://ewiva2acu1kc"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_ajx7o"]
+[ext_resource type="Script" uid="uid://d1l0vekmf34re" path="res://scripts/upgrades/effects/effect_adjust_letter_count.gd" id="2_25l68"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_dniwm"]
+
+[sub_resource type="Resource" id="Resource_w4ajn"]
+script = ExtResource("2_25l68")
+letter = "F"
+delta = 2
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[sub_resource type="Resource" id="Resource_nihyw"]
+script = ExtResource("2_25l68")
+letter = "W"
+delta = 2
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[resource]
+script = ExtResource("2_dniwm")
+id = "d_add_fw"
+title = "Add 2 FW"
+description = "Add +2 F tiles and +2 W tiles to your deck"
+kind = 1
+effects = Array[ExtResource("1_ajx7o")]([SubResource("Resource_w4ajn"), SubResource("Resource_nihyw")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

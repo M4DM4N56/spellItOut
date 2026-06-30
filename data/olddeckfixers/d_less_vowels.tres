@@ -1,0 +1,50 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://dubo158ns1aeh"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_1k6hh"]
+[ext_resource type="Script" uid="uid://d1l0vekmf34re" path="res://scripts/upgrades/effects/effect_adjust_letter_count.gd" id="2_2lssm"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_3otts"]
+
+[sub_resource type="Resource" id="Resource_e8ffp"]
+script = ExtResource("2_2lssm")
+delta = -1
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[sub_resource type="Resource" id="Resource_4hu18"]
+script = ExtResource("2_2lssm")
+letter = "E"
+delta = -1
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[sub_resource type="Resource" id="Resource_n1gvx"]
+script = ExtResource("2_2lssm")
+letter = "I"
+delta = -1
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[sub_resource type="Resource" id="Resource_iirol"]
+script = ExtResource("2_2lssm")
+letter = "O"
+delta = -1
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[sub_resource type="Resource" id="Resource_bjn6o"]
+script = ExtResource("2_2lssm")
+letter = "U"
+delta = -1
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[sub_resource type="Resource" id="Resource_4dwwo"]
+script = ExtResource("2_2lssm")
+letter = "Y"
+delta = -1
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[resource]
+script = ExtResource("2_3otts")
+id = "d_less_vowels"
+title = "Less Vowels"
+description = "Delete one A, E, I, O, U, and Y tile from your deck"
+kind = 1
+repeatable = true
+effects = Array[ExtResource("1_1k6hh")]([SubResource("Resource_e8ffp"), SubResource("Resource_4hu18"), SubResource("Resource_n1gvx"), SubResource("Resource_iirol"), SubResource("Resource_bjn6o"), SubResource("Resource_4dwwo")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

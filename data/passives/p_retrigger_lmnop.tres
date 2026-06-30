@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://d0gw6hvt02kw0"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_jcklq"]
+[ext_resource type="Script" uid="uid://77jsgj12jtxu" path="res://scripts/passives/rules/rule_rtr_if_letter_in_set.gd" id="2_216dp"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_i8h2o"]
+[ext_resource type="Script" uid="uid://ocl2j7aqlaf6" path="res://scripts/upgrades/effects/effect_add_passive_rule.gd" id="2_qf45w"]
+
+[sub_resource type="Resource" id="Resource_f3qpl"]
+script = ExtResource("2_216dp")
+id = "p_retrigger_lmnop"
+display_name = "ELEMENOPEE"
+description = "Retrigger all L, M, N, O, and P tiles."
+hook = 0
+metadata/_custom_type_script = "uid://77jsgj12jtxu"
+
+[sub_resource type="Resource" id="Resource_mev11"]
+script = ExtResource("2_qf45w")
+rule = SubResource("Resource_f3qpl")
+metadata/_custom_type_script = "uid://ocl2j7aqlaf6"
+
+[resource]
+script = ExtResource("2_i8h2o")
+id = "p_retrigger_lmnop"
+title = "ELEMENOPEE"
+description = "Retrigger all L, M, N, O, and P tiles."
+rarity = 1
+effects = Array[ExtResource("1_jcklq")]([SubResource("Resource_mev11")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

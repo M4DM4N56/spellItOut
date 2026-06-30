@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://bnotb5ufantwn"]
+
+[ext_resource type="Script" uid="uid://b0m64cl3h6mdc" path="res://scenes/slot/score_slot.gd" id="1_kwno6"]
+[ext_resource type="Texture2D" uid="uid://cmgn54dbl7hpu" path="res://assets/arts/slot.png" id="2_7akqm"]
+[ext_resource type="FontFile" uid="uid://chepr2mcqsxg4" path="res://assets/fonts/Lato-Bold.ttf" id="3_7akqm"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kwno6"]
+size = Vector2(32, 32)
+
+[node name="Score_Slot" type="Area2D" unique_id=793309601 groups=["score_slot"]]
+script = ExtResource("1_kwno6")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1554740000]
+texture = ExtResource("2_7akqm")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1132776687]
+visible = false
+shape = SubResource("RectangleShape2D_kwno6")
+
+[node name="BonusLabel" type="Label" parent="." unique_id=1591910415]
+offset_left = -11.999999
+offset_top = 9.59999
+offset_right = 12.000001
+offset_bottom = 33.59999
+theme_override_fonts/font = ExtResource("3_7akqm")
+theme_override_font_sizes/font_size = 12
+horizontal_alignment = 1
+vertical_alignment = 1

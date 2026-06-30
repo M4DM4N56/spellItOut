@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://cqu35o6fg3mut"]
+
+[ext_resource type="Script" uid="uid://bgeghfg7t4rv8" path="res://scenes/upgrade_cards/upgrade_card.gd" id="1_8csb8"]
+[ext_resource type="FontFile" uid="uid://chepr2mcqsxg4" path="res://assets/fonts/Lato-Bold.ttf" id="2_8csb8"]
+[ext_resource type="Texture2D" uid="uid://b442w4ni520k0" path="res://assets/arts/card_upgrade.png" id="2_x8twd"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vx4y2"]
+size = Vector2(100, 48)
+
+[node name="UpgradeCard" type="Node2D" unique_id=1313405028]
+z_index = 10
+script = ExtResource("1_8csb8")
+
+[node name="Visual" type="Node2D" parent="." unique_id=9393475]
+
+[node name="tilesprite" type="Sprite2D" parent="Visual" unique_id=895580417]
+position = Vector2(7.1525574e-07, 0)
+texture = ExtResource("2_x8twd")
+
+[node name="Text_Label" type="Label" parent="Visual" unique_id=1437110365]
+custom_minimum_size = Vector2(24, 24)
+offset_left = -48.0
+offset_top = -20.0
+offset_right = 48.0
+offset_bottom = 18.0
+theme_override_colors/font_color = Color(0.011764706, 0.011764706, 0.011764706, 1)
+theme_override_fonts/font = ExtResource("2_8csb8")
+theme_override_font_sizes/font_size = 15
+horizontal_alignment = 1
+vertical_alignment = 1
+max_lines_visible = 1
+
+[node name="Score_Label" type="Label" parent="Visual" unique_id=538649838]
+visible = false
+custom_minimum_size = Vector2(24, 24)
+anchors_preset = -1
+anchor_left = 0.89100003
+anchor_top = 0.95300007
+anchor_right = 0.89100003
+anchor_bottom = 0.95300007
+offset_left = 37.0
+offset_top = 37.0
+offset_right = 62.0
+offset_bottom = 61.0
+theme_override_colors/font_color = Color(0.011764706, 0.011764706, 0.011764706, 1)
+theme_override_fonts/font = ExtResource("2_8csb8")
+theme_override_font_sizes/font_size = 7
+text = "10"
+horizontal_alignment = 2
+vertical_alignment = 1
+max_lines_visible = 1
+visible_characters = 8
+visible_ratio = 4.0
+
+[node name="Hitbox" type="Area2D" parent="." unique_id=1288171234]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox" unique_id=1593960913]
+visible = false
+shape = SubResource("RectangleShape2D_vx4y2")
+
+[connection signal="input_event" from="Hitbox" to="." method="_on_hitbox_input_event"]
+[connection signal="mouse_entered" from="Hitbox" to="." method="_on_hitbox_mouse_entered"]
+[connection signal="mouse_exited" from="Hitbox" to="." method="_on_hitbox_mouse_exited"]

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://blstse5ymch33"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_3rga6"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_4tlao"]
+[ext_resource type="Script" uid="uid://d1l0vekmf34re" path="res://scripts/upgrades/effects/effect_adjust_letter_count.gd" id="2_x10u6"]
+
+[sub_resource type="Resource" id="Resource_5l6j3"]
+script = ExtResource("2_x10u6")
+letter = "N"
+delta = 2
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[sub_resource type="Resource" id="Resource_8lbyy"]
+script = ExtResource("2_x10u6")
+letter = "K"
+delta = 2
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[resource]
+script = ExtResource("2_4tlao")
+id = "d_more_nk"
+title = "More NK"
+description = "Add two N and K tiles to your deck"
+kind = 1
+repeatable = true
+effects = Array[ExtResource("1_3rga6")]([SubResource("Resource_5l6j3"), SubResource("Resource_8lbyy")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

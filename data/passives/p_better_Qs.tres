@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://b87dhav2mly0d"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_tf5hm"]
+[ext_resource type="Script" uid="uid://d1ho6kqp76j0i" path="res://scripts/passives/rules/rule_add_when_letter_scored.gd" id="2_aelox"]
+[ext_resource type="Script" uid="uid://ocl2j7aqlaf6" path="res://scripts/upgrades/effects/effect_add_passive_rule.gd" id="3_qj6wb"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="4_03pcu"]
+
+[sub_resource type="Resource" id="Resource_gmbjb"]
+script = ExtResource("2_aelox")
+letter = "Q"
+add_amount = 17
+id = "p_better_Qs"
+display_name = "Better Qs"
+description = "Q tiles score an extra +17"
+hook = 1
+metadata/_custom_type_script = "uid://d1ho6kqp76j0i"
+
+[sub_resource type="Resource" id="Resource_tqob3"]
+script = ExtResource("3_qj6wb")
+rule = SubResource("Resource_gmbjb")
+metadata/_custom_type_script = "uid://ocl2j7aqlaf6"
+
+[resource]
+script = ExtResource("4_03pcu")
+id = "p_better_Qs"
+title = "Better Qs"
+description = "A tiles score an extra +17"
+effects = Array[ExtResource("1_tf5hm")]([SubResource("Resource_tqob3")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

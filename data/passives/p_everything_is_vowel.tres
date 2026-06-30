@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://bnvtgieynm4a"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_7581o"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_4c77w"]
+[ext_resource type="Script" uid="uid://cs6dc7628ickb" path="res://scripts/passives/rules/rule_all_letters_are_vowels.gd" id="2_8k3l2"]
+[ext_resource type="Script" uid="uid://ocl2j7aqlaf6" path="res://scripts/upgrades/effects/effect_add_passive_rule.gd" id="2_ejxt7"]
+
+[sub_resource type="Resource" id="Resource_65wub"]
+script = ExtResource("2_8k3l2")
+id = "p_everything_is_vowel"
+display_name = "Onomatopoeia"
+description = "All letters are considered vowels"
+metadata/_custom_type_script = "uid://cs6dc7628ickb"
+
+[sub_resource type="Resource" id="Resource_8k3l2"]
+script = ExtResource("2_ejxt7")
+rule = SubResource("Resource_65wub")
+metadata/_custom_type_script = "uid://ocl2j7aqlaf6"
+
+[resource]
+script = ExtResource("2_4c77w")
+id = "p_everything_is_vowel"
+title = "Onomatopoeia"
+description = "All letters are considered vowels"
+effects = Array[ExtResource("1_7581o")]([SubResource("Resource_8k3l2")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

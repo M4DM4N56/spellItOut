@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://c6ku4ykltag8c"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_05btp"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_3h0sk"]
+[ext_resource type="Script" uid="uid://1gkuilhfyvqg" path="res://scripts/upgrades/effects/effect_multiply_letter_count.gd" id="2_dc5rn"]
+
+[sub_resource type="Resource" id="Resource_a83rt"]
+script = ExtResource("2_dc5rn")
+letter = "R"
+factor = 0.5
+metadata/_custom_type_script = "uid://1gkuilhfyvqg"
+
+[resource]
+script = ExtResource("2_3h0sk")
+id = "d_add_4_r"
+title = "Halves Rs"
+description = "Halves the number of Rs in your deck"
+kind = 1
+repeatable = true
+effects = Array[ExtResource("1_05btp")]([SubResource("Resource_a83rt")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

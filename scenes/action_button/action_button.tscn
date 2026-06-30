@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://csfha2vec5jgj"]
+
+[ext_resource type="Script" uid="uid://fqol6mpxicxa" path="res://scenes/action_button/action_button.gd" id="1_0odkq"]
+
+[node name="ActionButton" type="Button" unique_id=1178476234]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -48.0
+offset_top = -20.0
+offset_right = -592.0
+offset_bottom = -300.0
+grow_horizontal = 2
+grow_vertical = 2
+toggle_mode = true
+script = ExtResource("1_0odkq")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1606287021]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -29.5
+offset_top = -25.0
+offset_right = 29.5
+offset_bottom = 25.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = -1
+alignment = 1
+
+[node name="TitleLabel" type="Label" parent="VBoxContainer" unique_id=462598823]
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+text = "Title"
+horizontal_alignment = 1
+
+[node name="SubLabel" type="Label" parent="VBoxContainer" unique_id=2086994159]
+modulate = Color(1, 1, 1, 0.3019608)
+layout_mode = 2
+theme_override_font_sizes/font_size = 8
+text = "subtitle"
+horizontal_alignment = 1

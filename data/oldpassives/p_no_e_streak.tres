@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://d4hmyl6rgegsp"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_5w6rd"]
+[ext_resource type="Script" uid="uid://c6xavx7un517h" path="res://scripts/passives/rules/rule_no_e_streak.gd" id="2_75yov"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_vdm4y"]
+[ext_resource type="Script" uid="uid://ocl2j7aqlaf6" path="res://scripts/upgrades/effects/effect_add_passive_rule.gd" id="3_j0ov2"]
+
+[sub_resource type="Resource" id="Resource_y2jw0"]
+script = ExtResource("2_75yov")
+id = "p_no_e_streak"
+display_name = "No E Streak"
+description = "For every word scored without an E, this passive scores an additional +2. Resets to 0 once streak broken."
+metadata/_custom_type_script = "uid://c6xavx7un517h"
+
+[sub_resource type="Resource" id="Resource_1jb1l"]
+script = ExtResource("3_j0ov2")
+rule = SubResource("Resource_y2jw0")
+metadata/_custom_type_script = "uid://ocl2j7aqlaf6"
+
+[resource]
+script = ExtResource("2_vdm4y")
+id = "p_no_e_streak"
+title = "No E Streak"
+description = "For every word scored without an E, this passive scores an additional +3. Resets to 0 once streak broken."
+effects = Array[ExtResource("1_5w6rd")]([SubResource("Resource_1jb1l")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

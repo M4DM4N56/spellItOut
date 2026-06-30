@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://b5i67d3shvhsn"]
+
+[ext_resource type="Script" uid="uid://db22v5eu5migm" path="res://scenes/ScoreReplayController/score_replay_controller.gd" id="1_ojhii"]
+[ext_resource type="PackedScene" uid="uid://d2mnrpxikb0ya" path="res://scenes/score_pop_up/score_pop_up.tscn" id="2_va7yl"]
+[ext_resource type="Resource" uid="uid://bdb67p1fnw71n" path="res://data/configs/score_replay_profile.tres" id="3_q8oli"]
+[ext_resource type="Script" uid="uid://d0fols2ir2oui" path="res://scenes/ScoreReplayController/replay_sfx_player.gd" id="4_pikko"]
+[ext_resource type="AudioStream" uid="uid://dsjtqdsjkdq7k" path="res://assets/audio/sfx/unclick1.wav" id="5_ja16o"]
+[ext_resource type="AudioStream" uid="uid://bl0lmh2w1re6w" path="res://assets/audio/sfx/unclick2.wav" id="6_irnof"]
+[ext_resource type="AudioStream" uid="uid://dhkrkdm1a82n1" path="res://assets/audio/sfx/unclick3.wav" id="7_8y2ll"]
+[ext_resource type="AudioStream" uid="uid://ccbyabj0yrix7" path="res://assets/audio/sfx/unclick4.wav" id="8_g03tg"]
+
+[node name="ScoreReplayController" type="Node" unique_id=655481300]
+script = ExtResource("1_ojhii")
+pop_up_scene = ExtResource("2_va7yl")
+replay_profile = ExtResource("3_q8oli")
+sfx_player_path = NodePath("ReplaySFXPlayer")
+
+[node name="ReplaySFXPlayer" type="Node" parent="." unique_id=1302477175]
+script = ExtResource("4_pikko")
+streams = Array[AudioStream]([ExtResource("5_ja16o"), ExtResource("6_irnof"), ExtResource("7_8y2ll"), ExtResource("8_g03tg")])

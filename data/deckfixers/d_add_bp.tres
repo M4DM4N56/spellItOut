@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://l3o33qdfyf56"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_mh7eu"]
+[ext_resource type="Script" uid="uid://d1l0vekmf34re" path="res://scripts/upgrades/effects/effect_adjust_letter_count.gd" id="2_ap4ce"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_bn2rr"]
+
+[sub_resource type="Resource" id="Resource_eloq8"]
+script = ExtResource("2_ap4ce")
+letter = "B"
+delta = 2
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[sub_resource type="Resource" id="Resource_200v3"]
+script = ExtResource("2_ap4ce")
+letter = "P"
+delta = 2
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[resource]
+script = ExtResource("2_bn2rr")
+id = "d_add_bp"
+title = "Add 2 BP"
+description = "Add +2 B tiles and +2 P tiles to your deck"
+kind = 1
+effects = Array[ExtResource("1_mh7eu")]([SubResource("Resource_eloq8"), SubResource("Resource_200v3")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

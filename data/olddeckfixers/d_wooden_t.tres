@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://bbowqta1mhq36"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_51y5r"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_2o8kd"]
+[ext_resource type="Script" uid="uid://dfa61gocieot4" path="res://scripts/upgrades/effects/effect_set_letter_tags.gd" id="2_lkknq"]
+
+[sub_resource type="Resource" id="Resource_lbpb0"]
+script = ExtResource("2_lkknq")
+letter = "T"
+tag = "wooden"
+metadata/_custom_type_script = "uid://dfa61gocieot4"
+
+[resource]
+script = ExtResource("2_2o8kd")
+id = "d_wooden_t"
+title = "wooden Ts"
+description = "Turn all T tiles wooden.
+Wooden Tiles score x1.75 when used in a word."
+kind = 1
+effects = Array[ExtResource("1_51y5r")]([SubResource("Resource_lbpb0")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

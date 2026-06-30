@@ -1,0 +1,96 @@
+[gd_scene format=3 uid="uid://i71ln27jrog4"]
+
+[ext_resource type="Script" uid="uid://d08hdbr2gjtf4" path="res://scenes/screens/game.gd" id="1_lyhax"]
+[ext_resource type="Script" uid="uid://xvc03vn6g2id" path="res://scenes/managers/tile_manager.gd" id="2_365ku"]
+[ext_resource type="PackedScene" uid="uid://dn1hmbkdkv8p5" path="res://scenes/ScoreEngine.tscn" id="2_pmcmx"]
+[ext_resource type="PackedScene" uid="uid://cgiky06h52ltl" path="res://scenes/tile/Tile.tscn" id="3_gg4pt"]
+[ext_resource type="Script" uid="uid://fe4w4qc3wh0e" path="res://scenes/managers/deck_manager.gd" id="5_qf6a8"]
+[ext_resource type="Resource" uid="uid://dmb0rlvc566q2" path="res://data/tiles/default_deck.tres" id="6_365ku"]
+[ext_resource type="Script" uid="uid://cibbmvl671fb6" path="res://scenes/managers/hand_slot_manager.gd" id="6_wnrko"]
+[ext_resource type="PackedScene" uid="uid://dvs8ry02s33j6" path="res://scenes/slot/hand_slot.tscn" id="7_56wml"]
+[ext_resource type="Script" uid="uid://d2kdu0rlckpue" path="res://scenes/managers/score_slot_manager.gd" id="7_qf6a8"]
+[ext_resource type="PackedScene" uid="uid://bnotb5ufantwn" path="res://scenes/slot/score_slot.tscn" id="9_56wml"]
+[ext_resource type="FontFile" uid="uid://chepr2mcqsxg4" path="res://arts/assets/fonts/Lato-Bold.ttf" id="10_56wml"]
+
+[node name="Game" type="Node2D" unique_id=637674722]
+script = ExtResource("1_lyhax")
+draw_count = 20
+min_word_length = null
+max_discard_tiles = null
+
+[node name="ScoreEngine" parent="." unique_id=1510214817 instance=ExtResource("2_pmcmx")]
+
+[node name="DeckManager" type="Node" parent="." unique_id=228071168]
+script = ExtResource("5_qf6a8")
+deck_config = ExtResource("6_365ku")
+
+[node name="ScoreSlotManager" type="Node2D" parent="." unique_id=572569157]
+script = ExtResource("7_qf6a8")
+slot_scene = ExtResource("9_56wml")
+
+[node name="ScoreAnchor" type="Node2D" parent="ScoreSlotManager" unique_id=32507866]
+position = Vector2(256, 64)
+
+[node name="HandSlotManager" type="Node2D" parent="." unique_id=1603229704]
+script = ExtResource("6_wnrko")
+slot_scene = ExtResource("7_56wml")
+cols = 5
+
+[node name="HandAnchor" type="Node2D" parent="HandSlotManager" unique_id=57624307]
+position = Vector2(371, 230)
+
+[node name="TileManager" type="Node2D" parent="." unique_id=54783344]
+script = ExtResource("2_365ku")
+tile_scene = ExtResource("3_gg4pt")
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=1076564149]
+
+[node name="HUD" type="VBoxContainer" parent="UI" unique_id=1679565384]
+offset_left = 523.0
+offset_top = 133.0
+offset_right = 608.0
+offset_bottom = 300.0
+
+[node name="Counters" type="VBoxContainer" parent="UI/HUD" unique_id=60523085]
+layout_mode = 2
+
+[node name="ScoreLabel" type="Label" parent="UI/HUD/Counters" unique_id=1165866132]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("10_56wml")
+
+[node name="HandsLabel" type="Label" parent="UI/HUD/Counters" unique_id=1609695214]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("10_56wml")
+
+[node name="DiscardsLabel" type="Label" parent="UI/HUD/Counters" unique_id=522601910]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("10_56wml")
+
+[node name="Actions" type="VBoxContainer" parent="UI/HUD" unique_id=1337076604]
+layout_mode = 2
+
+[node name="SubmitButton" type="Button" parent="UI/HUD/Actions" unique_id=2129212173]
+layout_mode = 2
+focus_mode = 0
+theme_override_fonts/font = ExtResource("10_56wml")
+text = "Submit"
+
+[node name="DiscardButton" type="Button" parent="UI/HUD/Actions" unique_id=1714369846]
+layout_mode = 2
+focus_mode = 0
+theme_override_fonts/font = ExtResource("10_56wml")
+text = "Discard"
+
+[node name="ReturnAllButton" type="Button" parent="UI/HUD/Actions" unique_id=1998686387]
+layout_mode = 2
+text = "Return"
+
+[node name="InfoLabel" type="Label" parent="UI" unique_id=1702054133]
+offset_left = 26.0
+offset_top = 24.0
+offset_right = 111.0
+offset_bottom = 47.0
+
+[connection signal="pressed" from="UI/HUD/Actions/SubmitButton" to="." method="_on_submit_pressed"]
+[connection signal="pressed" from="UI/HUD/Actions/DiscardButton" to="." method="_on_discard_pressed"]
+[connection signal="pressed" from="UI/HUD/Actions/ReturnAllButton" to="." method="_on_return_all_pressed"]

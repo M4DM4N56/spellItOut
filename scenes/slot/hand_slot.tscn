@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://dvs8ry02s33j6"]
+
+[ext_resource type="Script" uid="uid://1yt8fqeixtsb" path="res://scenes/slot/hand_slot.gd" id="1_oxjt2"]
+[ext_resource type="Texture2D" uid="uid://cmgn54dbl7hpu" path="res://assets/arts/slot.png" id="2_oxjt2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_oxjt2"]
+size = Vector2(32, 32)
+
+[node name="Hand_Slot" type="Area2D" unique_id=59713265 groups=["hand_slot"]]
+script = ExtResource("1_oxjt2")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=457544023]
+texture = ExtResource("2_oxjt2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=556675451]
+shape = SubResource("RectangleShape2D_oxjt2")

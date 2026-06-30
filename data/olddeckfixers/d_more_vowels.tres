@@ -1,0 +1,46 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://8juvbucoopre"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_yvkys"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_1jb5f"]
+[ext_resource type="Script" uid="uid://d1l0vekmf34re" path="res://scripts/upgrades/effects/effect_adjust_letter_count.gd" id="2_wlf8t"]
+
+[sub_resource type="Resource" id="Resource_bb75b"]
+script = ExtResource("2_wlf8t")
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[sub_resource type="Resource" id="Resource_yuqvv"]
+script = ExtResource("2_wlf8t")
+letter = "E"
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[sub_resource type="Resource" id="Resource_gipbn"]
+script = ExtResource("2_wlf8t")
+letter = "I"
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[sub_resource type="Resource" id="Resource_mqwbb"]
+script = ExtResource("2_wlf8t")
+letter = "O"
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[sub_resource type="Resource" id="Resource_oes32"]
+script = ExtResource("2_wlf8t")
+letter = "U"
+delta = 2
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[sub_resource type="Resource" id="Resource_ndwva"]
+script = ExtResource("2_wlf8t")
+letter = "Y"
+delta = 2
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[resource]
+script = ExtResource("2_1jb5f")
+id = "d_more_vowels"
+title = "More Vowels"
+description = "Add one A, E, I, and O tiles, and add two U and Y tiles. (8 tiles total)"
+kind = 1
+repeatable = true
+effects = Array[ExtResource("1_yvkys")]([SubResource("Resource_bb75b"), SubResource("Resource_yuqvv"), SubResource("Resource_gipbn"), SubResource("Resource_mqwbb"), SubResource("Resource_oes32"), SubResource("Resource_ndwva")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

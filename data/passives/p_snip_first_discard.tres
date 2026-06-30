@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://pp6moixyyijo"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_i33hk"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_4mvnp"]
+[ext_resource type="Script" uid="uid://co42ldxrgbaqd" path="res://scripts/passives/rules/rule_delete_first_discard.gd" id="2_m05m7"]
+[ext_resource type="Script" uid="uid://ocl2j7aqlaf6" path="res://scripts/upgrades/effects/effect_add_passive_rule.gd" id="3_wnrti"]
+
+[sub_resource type="Resource" id="Resource_0htpl"]
+script = ExtResource("2_m05m7")
+id = "p_snip_first_discard"
+display_name = "Culler"
+description = "If the first discard is exactly two cards, permanently remove those cards from the deck."
+metadata/_custom_type_script = "uid://co42ldxrgbaqd"
+
+[sub_resource type="Resource" id="Resource_k1myt"]
+script = ExtResource("3_wnrti")
+rule = SubResource("Resource_0htpl")
+metadata/_custom_type_script = "uid://ocl2j7aqlaf6"
+
+[resource]
+script = ExtResource("2_4mvnp")
+id = "p_snip_first_discard"
+title = "Culler"
+description = "If the first discard is exactly two cards, permanently remove those cards from the deck."
+rarity = 1
+effects = Array[ExtResource("1_i33hk")]([SubResource("Resource_k1myt")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

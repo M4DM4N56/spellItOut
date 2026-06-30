@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://bf3tsactlko7o"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_sbf76"]
+[ext_resource type="Script" uid="uid://d1l0vekmf34re" path="res://scripts/upgrades/effects/effect_adjust_letter_count.gd" id="2_k8je1"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_pyi6o"]
+
+[sub_resource type="Resource" id="Resource_ts2iy"]
+script = ExtResource("2_k8je1")
+letter = "D"
+delta = 2
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[sub_resource type="Resource" id="Resource_wttks"]
+script = ExtResource("2_k8je1")
+letter = "R"
+delta = 2
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[resource]
+script = ExtResource("2_pyi6o")
+id = "d_add_dr"
+title = "Add 2 DR"
+description = "Add +2 D tiles and +2 R tiles to your deck"
+kind = 1
+effects = Array[ExtResource("1_sbf76")]([SubResource("Resource_ts2iy"), SubResource("Resource_wttks")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

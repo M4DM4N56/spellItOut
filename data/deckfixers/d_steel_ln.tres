@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://8qs3i76ptp3q"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_udt62"]
+[ext_resource type="Script" uid="uid://dfa61gocieot4" path="res://scripts/upgrades/effects/effect_set_letter_tags.gd" id="2_slino"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="3_k5rdt"]
+
+[sub_resource type="Resource" id="Resource_s7mm1"]
+script = ExtResource("2_slino")
+letter = "L"
+tag = "steel"
+metadata/_custom_type_script = "uid://dfa61gocieot4"
+
+[sub_resource type="Resource" id="Resource_bkxkq"]
+script = ExtResource("2_slino")
+letter = "N"
+tag = "steel"
+metadata/_custom_type_script = "uid://dfa61gocieot4"
+
+[resource]
+script = ExtResource("3_k5rdt")
+id = "d_steel_ln"
+title = "Steel LN"
+description = "Turn all L and N tiles steel
+
+Steel tiles get retriggered twice when scored"
+kind = 1
+effects = Array[ExtResource("1_udt62")]([SubResource("Resource_s7mm1"), SubResource("Resource_bkxkq")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

@@ -1,0 +1,22 @@
+extends Passive_Effect
+class_name Eff_Add_By_Word_Tag_Count
+
+@export var tag: String = "wooden"
+@export var per_tile_factor: float = 5
+
+func make_event(ctx: Dictionary, rule_id: String, display_name: String) -> Dictionary:
+	var stats: Stats_Snapshot = ctx.get("stats")
+	if stats == null:
+		return {}
+
+	var t := tag.to_lower()
+	var n := int(stats.word_tag_counts.get(t, 0))
+	if n <= 0:
+		return {}
+
+	return {
+		"type": "add",
+		"amount": n * per_tile_factor,
+		"source": (display_name if display_name != "" else rule_id),
+		"rule_id": rule_id
+	}

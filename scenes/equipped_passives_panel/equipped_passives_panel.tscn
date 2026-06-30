@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://b4ndlfijsj1pr"]
+
+[ext_resource type="Script" uid="uid://c7hnmdoyge234" path="res://scenes/equipped_passives_panel/equipped_passives_panel.gd" id="1_0r1s2"]
+[ext_resource type="PackedScene" uid="uid://53fw4xe4jwcl" path="res://scenes/upgrade_cards/equipped_passive_slot.tscn" id="2_g43n7"]
+
+[node name="EquippedPassivesPanel" type="Node2D" unique_id=622312282]
+script = ExtResource("1_0r1s2")
+slot_scene = ExtResource("2_g43n7")
+
+[node name="Positions" type="Node2D" parent="." unique_id=1453682360]
+
+[node name="S0" type="Marker2D" parent="Positions" unique_id=1065999285]
+position = Vector2(-57, -52)
+
+[node name="S1" type="Marker2D" parent="Positions" unique_id=647460241]
+position = Vector2(47, -52)
+
+[node name="S2" type="Marker2D" parent="Positions" unique_id=1819698224]
+position = Vector2(-57, 0)
+
+[node name="S3" type="Marker2D" parent="Positions" unique_id=1191891348]
+position = Vector2(47, 0)
+
+[node name="S4" type="Marker2D" parent="Positions" unique_id=619296467]
+position = Vector2(-57, 52)
+
+[node name="S5" type="Marker2D" parent="Positions" unique_id=346734638]
+position = Vector2(47, 52)
+
+[node name="Slots" type="Node2D" parent="." unique_id=1513419078]

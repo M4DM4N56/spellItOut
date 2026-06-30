@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://ddp1a1tcjhn10"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_eddup"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_elk1v"]
+[ext_resource type="Script" uid="uid://d1l0vekmf34re" path="res://scripts/upgrades/effects/effect_adjust_letter_count.gd" id="2_yg2et"]
+
+[sub_resource type="Resource" id="Resource_d6e3s"]
+script = ExtResource("2_yg2et")
+letter = "H"
+delta = 2
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[sub_resource type="Resource" id="Resource_m5q46"]
+script = ExtResource("2_yg2et")
+letter = "M"
+delta = 2
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[resource]
+script = ExtResource("2_elk1v")
+id = "d_add_hm"
+title = "Add 2 HM"
+description = "Add +2 H tiles and +2 M tiles to your deck"
+kind = 1
+effects = Array[ExtResource("1_eddup")]([SubResource("Resource_d6e3s"), SubResource("Resource_m5q46")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

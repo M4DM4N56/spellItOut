@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://c5ksok4trcxk4"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_t7vwn"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_bu1on"]
+[ext_resource type="Script" uid="uid://d1l0vekmf34re" path="res://scripts/upgrades/effects/effect_adjust_letter_count.gd" id="2_u47ki"]
+
+[sub_resource type="Resource" id="Resource_o1p8h"]
+script = ExtResource("2_u47ki")
+letter = "W"
+delta = 2
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[sub_resource type="Resource" id="Resource_55dkw"]
+script = ExtResource("2_u47ki")
+letter = "Q"
+delta = 2
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[resource]
+script = ExtResource("2_bu1on")
+id = "d_add_wq"
+title = "Add 2 WQ"
+description = "Add +2 W tiles and +2 Q tiles to your deck"
+kind = 1
+effects = Array[ExtResource("1_t7vwn")]([SubResource("Resource_o1p8h"), SubResource("Resource_55dkw")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

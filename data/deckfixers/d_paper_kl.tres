@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://j1aca4f7ojec"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_mlkx5"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_7y662"]
+[ext_resource type="Script" uid="uid://dfa61gocieot4" path="res://scripts/upgrades/effects/effect_set_letter_tags.gd" id="2_71ith"]
+
+[sub_resource type="Resource" id="Resource_7cyro"]
+script = ExtResource("2_71ith")
+letter = "K"
+tag = "paper"
+metadata/_custom_type_script = "uid://dfa61gocieot4"
+
+[sub_resource type="Resource" id="Resource_xdhe0"]
+script = ExtResource("2_71ith")
+letter = "L"
+tag = "paper"
+metadata/_custom_type_script = "uid://dfa61gocieot4"
+
+[resource]
+script = ExtResource("2_7y662")
+id = "d_paper_kl"
+title = "Paper KL"
+description = "Turns all K and L tiles paper
+
+Paper tiles score an additional +14 points"
+kind = 1
+effects = Array[ExtResource("1_mlkx5")]([SubResource("Resource_7cyro"), SubResource("Resource_xdhe0")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

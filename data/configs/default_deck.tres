@@ -1,0 +1,175 @@
+[gd_resource type="Resource" script_class="Deck_Config" format=3 uid="uid://dmb0rlvc566q2"]
+
+[ext_resource type="Script" uid="uid://ba2uc71h170mc" path="res://data/deck/deck_entry.gd" id="1_hcala"]
+[ext_resource type="Resource" uid="uid://b0t7xhih0ncpj" path="res://data/tiles/definitions/A.tres" id="2_vc0vq"]
+[ext_resource type="Resource" uid="uid://djilj8wnim3ne" path="res://data/tiles/definitions/B.tres" id="3_ygv8i"]
+[ext_resource type="Script" uid="uid://n8yoxu7qsqjy" path="res://data/deck/deck_config.gd" id="4_b0imr"]
+[ext_resource type="Resource" uid="uid://t1wt5m282gd5" path="res://data/tiles/definitions/C.tres" id="4_vc0vq"]
+[ext_resource type="Resource" uid="uid://cpjl4exokjxq1" path="res://data/tiles/definitions/D.tres" id="5_umxgb"]
+[ext_resource type="Resource" uid="uid://t2id7ddqbcdf" path="res://data/tiles/definitions/E.tres" id="6_cnj6n"]
+[ext_resource type="Resource" uid="uid://dija31ul6pesw" path="res://data/tiles/definitions/F.tres" id="7_pd4q2"]
+[ext_resource type="Resource" uid="uid://ckon5jwi3fq8n" path="res://data/tiles/definitions/G.tres" id="8_orodu"]
+[ext_resource type="Resource" uid="uid://fs4f55a1885w" path="res://data/tiles/definitions/H.tres" id="9_ynlhr"]
+[ext_resource type="Resource" uid="uid://c4bdaucbakvek" path="res://data/tiles/definitions/I.tres" id="10_5lf5n"]
+[ext_resource type="Resource" uid="uid://cn7e7xww4vs44" path="res://data/tiles/definitions/J.tres" id="11_vauvy"]
+[ext_resource type="Resource" uid="uid://bxm34hsdutb3w" path="res://data/tiles/definitions/K.tres" id="12_dewh7"]
+[ext_resource type="Resource" uid="uid://cn37uebeh3jw" path="res://data/tiles/definitions/L.tres" id="13_yjg7f"]
+[ext_resource type="Resource" uid="uid://cbjdujd2gkcln" path="res://data/tiles/definitions/M.tres" id="14_sncmk"]
+[ext_resource type="Resource" uid="uid://byx63wov4c3bt" path="res://data/tiles/definitions/N.tres" id="15_7yqus"]
+[ext_resource type="Resource" uid="uid://bgd8sod1gwxpq" path="res://data/tiles/definitions/O.tres" id="16_qhwkl"]
+[ext_resource type="Resource" uid="uid://dpeiutim6ctou" path="res://data/tiles/definitions/P.tres" id="17_na8pr"]
+[ext_resource type="Resource" uid="uid://bkqn2yyhd4s6k" path="res://data/tiles/definitions/Q.tres" id="18_ywhfb"]
+[ext_resource type="Resource" uid="uid://b3oxcs6enjcjk" path="res://data/tiles/definitions/R.tres" id="19_eldi3"]
+[ext_resource type="Resource" uid="uid://q86qdfgh0ssf" path="res://data/tiles/definitions/S.tres" id="20_wejhi"]
+[ext_resource type="Resource" uid="uid://dhhho5a5g3df6" path="res://data/tiles/definitions/T.tres" id="21_xal83"]
+[ext_resource type="Resource" uid="uid://c60rcmisgylbw" path="res://data/tiles/definitions/U.tres" id="22_cebiy"]
+[ext_resource type="Resource" uid="uid://dir4ujxnugtty" path="res://data/tiles/definitions/V.tres" id="23_e1rfy"]
+[ext_resource type="Resource" uid="uid://or6ktqml11ce" path="res://data/tiles/definitions/W.tres" id="24_eelof"]
+[ext_resource type="Resource" uid="uid://brpqib26oxam6" path="res://data/tiles/definitions/X.tres" id="25_nwie6"]
+[ext_resource type="Resource" uid="uid://dere8jcjiivri" path="res://data/tiles/definitions/Y.tres" id="26_sq14j"]
+[ext_resource type="Resource" uid="uid://cowk54yotow6e" path="res://data/tiles/definitions/Z.tres" id="27_qat27"]
+
+[sub_resource type="Resource" id="Resource_vc0vq"]
+script = ExtResource("1_hcala")
+tile_data = ExtResource("2_vc0vq")
+count = 4
+metadata/_custom_type_script = "uid://ba2uc71h170mc"
+
+[sub_resource type="Resource" id="Resource_hcala"]
+script = ExtResource("1_hcala")
+tile_data = ExtResource("3_ygv8i")
+metadata/_custom_type_script = "uid://ba2uc71h170mc"
+
+[sub_resource type="Resource" id="Resource_ygv8i"]
+script = ExtResource("1_hcala")
+tile_data = ExtResource("4_vc0vq")
+metadata/_custom_type_script = "uid://ba2uc71h170mc"
+
+[sub_resource type="Resource" id="Resource_xkn8h"]
+script = ExtResource("1_hcala")
+tile_data = ExtResource("5_umxgb")
+count = 2
+metadata/_custom_type_script = "uid://ba2uc71h170mc"
+
+[sub_resource type="Resource" id="Resource_wl6ys"]
+script = ExtResource("1_hcala")
+tile_data = ExtResource("6_cnj6n")
+count = 6
+metadata/_custom_type_script = "uid://ba2uc71h170mc"
+
+[sub_resource type="Resource" id="Resource_0gjmj"]
+script = ExtResource("1_hcala")
+tile_data = ExtResource("7_pd4q2")
+metadata/_custom_type_script = "uid://ba2uc71h170mc"
+
+[sub_resource type="Resource" id="Resource_r1y33"]
+script = ExtResource("1_hcala")
+tile_data = ExtResource("8_orodu")
+metadata/_custom_type_script = "uid://ba2uc71h170mc"
+
+[sub_resource type="Resource" id="Resource_8eomh"]
+script = ExtResource("1_hcala")
+tile_data = ExtResource("9_ynlhr")
+metadata/_custom_type_script = "uid://ba2uc71h170mc"
+
+[sub_resource type="Resource" id="Resource_oi6sm"]
+script = ExtResource("1_hcala")
+tile_data = ExtResource("10_5lf5n")
+count = 4
+metadata/_custom_type_script = "uid://ba2uc71h170mc"
+
+[sub_resource type="Resource" id="Resource_mcm8w"]
+script = ExtResource("1_hcala")
+tile_data = ExtResource("11_vauvy")
+metadata/_custom_type_script = "uid://ba2uc71h170mc"
+
+[sub_resource type="Resource" id="Resource_2s2kq"]
+script = ExtResource("1_hcala")
+tile_data = ExtResource("12_dewh7")
+metadata/_custom_type_script = "uid://ba2uc71h170mc"
+
+[sub_resource type="Resource" id="Resource_ws56k"]
+script = ExtResource("1_hcala")
+tile_data = ExtResource("13_yjg7f")
+count = 2
+metadata/_custom_type_script = "uid://ba2uc71h170mc"
+
+[sub_resource type="Resource" id="Resource_cbwqm"]
+script = ExtResource("1_hcala")
+tile_data = ExtResource("14_sncmk")
+metadata/_custom_type_script = "uid://ba2uc71h170mc"
+
+[sub_resource type="Resource" id="Resource_2smsr"]
+script = ExtResource("1_hcala")
+tile_data = ExtResource("15_7yqus")
+count = 3
+metadata/_custom_type_script = "uid://ba2uc71h170mc"
+
+[sub_resource type="Resource" id="Resource_iorgr"]
+script = ExtResource("1_hcala")
+tile_data = ExtResource("16_qhwkl")
+count = 4
+metadata/_custom_type_script = "uid://ba2uc71h170mc"
+
+[sub_resource type="Resource" id="Resource_jblx8"]
+script = ExtResource("1_hcala")
+tile_data = ExtResource("17_na8pr")
+metadata/_custom_type_script = "uid://ba2uc71h170mc"
+
+[sub_resource type="Resource" id="Resource_wkcp2"]
+script = ExtResource("1_hcala")
+tile_data = ExtResource("18_ywhfb")
+metadata/_custom_type_script = "uid://ba2uc71h170mc"
+
+[sub_resource type="Resource" id="Resource_ygv26"]
+script = ExtResource("1_hcala")
+tile_data = ExtResource("19_eldi3")
+count = 3
+metadata/_custom_type_script = "uid://ba2uc71h170mc"
+
+[sub_resource type="Resource" id="Resource_g8hc5"]
+script = ExtResource("1_hcala")
+tile_data = ExtResource("20_wejhi")
+count = 2
+metadata/_custom_type_script = "uid://ba2uc71h170mc"
+
+[sub_resource type="Resource" id="Resource_bxrcu"]
+script = ExtResource("1_hcala")
+tile_data = ExtResource("21_xal83")
+count = 3
+metadata/_custom_type_script = "uid://ba2uc71h170mc"
+
+[sub_resource type="Resource" id="Resource_8bmly"]
+script = ExtResource("1_hcala")
+tile_data = ExtResource("22_cebiy")
+count = 2
+metadata/_custom_type_script = "uid://ba2uc71h170mc"
+
+[sub_resource type="Resource" id="Resource_r48px"]
+script = ExtResource("1_hcala")
+tile_data = ExtResource("23_e1rfy")
+metadata/_custom_type_script = "uid://ba2uc71h170mc"
+
+[sub_resource type="Resource" id="Resource_c2r8x"]
+script = ExtResource("1_hcala")
+tile_data = ExtResource("24_eelof")
+metadata/_custom_type_script = "uid://ba2uc71h170mc"
+
+[sub_resource type="Resource" id="Resource_2sdb3"]
+script = ExtResource("1_hcala")
+tile_data = ExtResource("25_nwie6")
+metadata/_custom_type_script = "uid://ba2uc71h170mc"
+
+[sub_resource type="Resource" id="Resource_45uoa"]
+script = ExtResource("1_hcala")
+tile_data = ExtResource("26_sq14j")
+metadata/_custom_type_script = "uid://ba2uc71h170mc"
+
+[sub_resource type="Resource" id="Resource_s45dj"]
+script = ExtResource("1_hcala")
+tile_data = ExtResource("27_qat27")
+metadata/_custom_type_script = "uid://ba2uc71h170mc"
+
+[resource]
+script = ExtResource("4_b0imr")
+entries = Array[ExtResource("1_hcala")]([SubResource("Resource_vc0vq"), SubResource("Resource_hcala"), SubResource("Resource_ygv8i"), SubResource("Resource_xkn8h"), SubResource("Resource_wl6ys"), SubResource("Resource_0gjmj"), SubResource("Resource_r1y33"), SubResource("Resource_8eomh"), SubResource("Resource_oi6sm"), SubResource("Resource_mcm8w"), SubResource("Resource_2s2kq"), SubResource("Resource_ws56k"), SubResource("Resource_cbwqm"), SubResource("Resource_2smsr"), SubResource("Resource_iorgr"), SubResource("Resource_jblx8"), SubResource("Resource_wkcp2"), SubResource("Resource_ygv26"), SubResource("Resource_g8hc5"), SubResource("Resource_bxrcu"), SubResource("Resource_8bmly"), SubResource("Resource_r48px"), SubResource("Resource_c2r8x"), SubResource("Resource_2sdb3"), SubResource("Resource_45uoa"), SubResource("Resource_s45dj")])

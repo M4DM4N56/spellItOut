@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://daxh4bj1jvd1"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_1v3c3"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_d86sl"]
+[ext_resource type="Script" uid="uid://dfa61gocieot4" path="res://scripts/upgrades/effects/effect_set_letter_tags.gd" id="2_pq45p"]
+
+[sub_resource type="Resource" id="Resource_dbxbv"]
+script = ExtResource("2_pq45p")
+letter = "D"
+tag = "steel"
+metadata/_custom_type_script = "uid://dfa61gocieot4"
+
+[sub_resource type="Resource" id="Resource_smmfq"]
+script = ExtResource("2_pq45p")
+letter = "Y"
+tag = "steel"
+metadata/_custom_type_script = "uid://dfa61gocieot4"
+
+[resource]
+script = ExtResource("2_d86sl")
+id = "d_steel_dy"
+title = "Steel DY"
+description = "Turn all D and Y tiles steel
+
+Steel tiles get retriggered twice when scored"
+effects = Array[ExtResource("1_1v3c3")]([SubResource("Resource_dbxbv"), SubResource("Resource_smmfq")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

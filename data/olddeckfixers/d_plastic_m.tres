@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://beapia5wfstsy"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_ady6g"]
+[ext_resource type="Script" uid="uid://dfa61gocieot4" path="res://scripts/upgrades/effects/effect_set_letter_tags.gd" id="2_bk44s"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_rtusw"]
+
+[sub_resource type="Resource" id="Resource_r61nc"]
+script = ExtResource("2_bk44s")
+letter = "M"
+metadata/_custom_type_script = "uid://dfa61gocieot4"
+
+[resource]
+script = ExtResource("2_rtusw")
+id = "d_plastic_m"
+title = "Plastic Ms"
+description = "Turn all M tiles plastic
+Plastic Tiles score x1.5 held in hand."
+kind = 1
+effects = Array[ExtResource("1_ady6g")]([SubResource("Resource_r61nc")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

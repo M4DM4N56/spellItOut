@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://bfevx7r2kbjhi"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_oxwt8"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_30rj8"]
+[ext_resource type="Script" uid="uid://drikpr5qpr35d" path="res://scripts/upgrades/passive_condition.gd" id="2_v37ps"]
+[ext_resource type="Script" uid="uid://nrkjnn4ti51t" path="res://scripts/upgrades/passive_effect.gd" id="3_r168y"]
+[ext_resource type="Script" uid="uid://s07kdho5u788" path="res://scripts/passives/effects/eff_add_const.gd" id="4_ssgdm"]
+[ext_resource type="Script" uid="uid://btk8y63doeisp" path="res://scripts/upgrades/rule_conditional.gd" id="5_x0j71"]
+[ext_resource type="Script" uid="uid://ocl2j7aqlaf6" path="res://scripts/upgrades/effects/effect_add_passive_rule.gd" id="6_db8cu"]
+
+[sub_resource type="Resource" id="Resource_ealby"]
+script = ExtResource("4_ssgdm")
+amount = 10
+metadata/_custom_type_script = "uid://s07kdho5u788"
+
+[sub_resource type="Resource" id="Resource_md4me"]
+script = ExtResource("5_x0j71")
+effects = Array[ExtResource("3_r168y")]([SubResource("Resource_ealby")])
+id = "p_flat_10"
+display_name = "Score +10"
+description = "Score +10 points every word"
+hook = 0
+metadata/_custom_type_script = "uid://btk8y63doeisp"
+
+[sub_resource type="Resource" id="Resource_a7d7h"]
+script = ExtResource("6_db8cu")
+rule = SubResource("Resource_md4me")
+metadata/_custom_type_script = "uid://ocl2j7aqlaf6"
+
+[resource]
+script = ExtResource("2_30rj8")
+id = "p_flat_10"
+title = "Score +10"
+description = "Score +10 points every word"
+effects = Array[ExtResource("1_oxwt8")]([SubResource("Resource_a7d7h")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://0fj5lfdgyaeg"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_q8sf4"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_ab678"]
+[ext_resource type="Script" uid="uid://d1l0vekmf34re" path="res://scripts/upgrades/effects/effect_adjust_letter_count.gd" id="2_qe30i"]
+
+[sub_resource type="Resource" id="Resource_wla8t"]
+script = ExtResource("2_qe30i")
+letter = "P"
+delta = 2
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[sub_resource type="Resource" id="Resource_cyoun"]
+script = ExtResource("2_qe30i")
+letter = "L"
+delta = 2
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[resource]
+script = ExtResource("2_ab678")
+id = "d_add_pl"
+title = "Add 2 PL"
+description = "Add +2 P tiles and +2 L tiles to your deck"
+kind = 1
+effects = Array[ExtResource("1_q8sf4")]([SubResource("Resource_wla8t"), SubResource("Resource_cyoun")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

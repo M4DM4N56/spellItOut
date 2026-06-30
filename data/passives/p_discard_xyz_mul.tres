@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://bop5sjoe8g6eo"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_jeiys"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_c1vws"]
+[ext_resource type="Script" uid="uid://drikpr5qpr35d" path="res://scripts/upgrades/passive_condition.gd" id="2_mtiqk"]
+[ext_resource type="Script" uid="uid://nrkjnn4ti51t" path="res://scripts/upgrades/passive_effect.gd" id="3_dfh56"]
+[ext_resource type="Script" uid="uid://dex72tbdkf7n1" path="res://scripts/passives/effects/eff_mul_by_round_discard_letters.gd" id="4_tv3vm"]
+[ext_resource type="Script" uid="uid://btk8y63doeisp" path="res://scripts/upgrades/rule_conditional.gd" id="5_qm8cf"]
+[ext_resource type="Script" uid="uid://ocl2j7aqlaf6" path="res://scripts/upgrades/effects/effect_add_passive_rule.gd" id="6_eadgt"]
+
+[sub_resource type="Resource" id="Resource_jym2l"]
+script = ExtResource("4_tv3vm")
+metadata/_custom_type_script = "uid://dex72tbdkf7n1"
+
+[sub_resource type="Resource" id="Resource_3yjgx"]
+script = ExtResource("5_qm8cf")
+effects = Array[ExtResource("3_dfh56")]([SubResource("Resource_jym2l")])
+id = "p_discard_xyz_mul"
+display_name = "X, Y, and Z"
+description = "Discarded X, Y, and Z tiles give an additional x0.5. Resets at the end of round."
+metadata/_custom_type_script = "uid://btk8y63doeisp"
+
+[sub_resource type="Resource" id="Resource_giq7l"]
+script = ExtResource("6_eadgt")
+rule = SubResource("Resource_3yjgx")
+metadata/_custom_type_script = "uid://ocl2j7aqlaf6"
+
+[resource]
+script = ExtResource("2_c1vws")
+id = "p_discard_xyz_mul"
+title = "X, Y, and Z"
+description = "Discarded X, Y, and Z tiles give an additional x0.5. Resets at the end of round."
+rarity = 2
+effects = Array[ExtResource("1_jeiys")]([SubResource("Resource_giq7l")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://b6atrjinytusw"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_c3eli"]
+[ext_resource type="Script" uid="uid://dfa61gocieot4" path="res://scripts/upgrades/effects/effect_set_letter_tags.gd" id="2_rvt0i"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_xdhls"]
+
+[sub_resource type="Resource" id="Resource_ea5xd"]
+script = ExtResource("2_rvt0i")
+letter = "F"
+tag = "paper"
+metadata/_custom_type_script = "uid://dfa61gocieot4"
+
+[sub_resource type="Resource" id="Resource_07tr2"]
+script = ExtResource("2_rvt0i")
+letter = "R"
+tag = "paper"
+metadata/_custom_type_script = "uid://dfa61gocieot4"
+
+[resource]
+script = ExtResource("2_xdhls")
+id = "d_paper_fr"
+title = "Paper FR"
+description = "Turn all F and R tiles paper
+
+Paper tiles score an additional +14 points"
+kind = 1
+effects = Array[ExtResource("1_c3eli")]([SubResource("Resource_ea5xd"), SubResource("Resource_07tr2")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

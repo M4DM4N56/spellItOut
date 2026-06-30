@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://53fw4xe4jwcl"]
+
+[ext_resource type="Script" uid="uid://8xjl2ag5nfbl" path="res://scenes/upgrade_cards/equipped_passive_slot.gd" id="1_i3c63"]
+[ext_resource type="Texture2D" uid="uid://b442w4ni520k0" path="res://assets/arts/card_upgrade.png" id="1_y8br1"]
+[ext_resource type="FontFile" uid="uid://chepr2mcqsxg4" path="res://assets/fonts/Lato-Bold.ttf" id="2_i3c63"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_i3c63"]
+size = Vector2(100, 48)
+
+[node name="EquippedPassiveSlot" type="Node2D" unique_id=3285902]
+script = ExtResource("1_i3c63")
+
+[node name="Visual" type="Node2D" parent="." unique_id=1475479735]
+
+[node name="tilesprite" type="Sprite2D" parent="Visual" unique_id=1169251488]
+position = Vector2(7.1525574e-07, 0)
+texture = ExtResource("1_y8br1")
+
+[node name="Text_Label" type="Label" parent="Visual" unique_id=1097544142]
+custom_minimum_size = Vector2(24, 24)
+offset_left = -48.0
+offset_top = -20.0
+offset_right = 48.0
+offset_bottom = 18.0
+theme_override_colors/font_color = Color(0.011764706, 0.011764706, 0.011764706, 1)
+theme_override_fonts/font = ExtResource("2_i3c63")
+theme_override_font_sizes/font_size = 15
+horizontal_alignment = 1
+vertical_alignment = 1
+max_lines_visible = 1
+
+[node name="Area2D" type="Area2D" parent="." unique_id=34024307]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=892013002]
+shape = SubResource("RectangleShape2D_i3c63")
+
+[connection signal="input_event" from="Area2D" to="." method="_on_hitbox_input_event"]
+[connection signal="mouse_entered" from="Area2D" to="." method="_on_area_2d_mouse_entered"]
+[connection signal="mouse_exited" from="Area2D" to="." method="_on_hitbox_mouse_exited"]

@@ -1,0 +1,42 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://s2xft5f48ix7"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_vxynd"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_e4oeb"]
+[ext_resource type="Script" uid="uid://drikpr5qpr35d" path="res://scripts/upgrades/passive_condition.gd" id="2_l0cof"]
+[ext_resource type="Script" uid="uid://b2gw6a3ouls1n" path="res://scripts/passives/conditions/cond_starts_with_vowel.gd" id="3_dqiet"]
+[ext_resource type="Script" uid="uid://nrkjnn4ti51t" path="res://scripts/upgrades/passive_effect.gd" id="4_0rmdu"]
+[ext_resource type="Script" uid="uid://s07kdho5u788" path="res://scripts/passives/effects/eff_add_const.gd" id="5_f02t5"]
+[ext_resource type="Script" uid="uid://btk8y63doeisp" path="res://scripts/upgrades/rule_conditional.gd" id="6_aghl6"]
+[ext_resource type="Script" uid="uid://ocl2j7aqlaf6" path="res://scripts/upgrades/effects/effect_add_passive_rule.gd" id="7_gol83"]
+
+[sub_resource type="Resource" id="Resource_4swmk"]
+script = ExtResource("3_dqiet")
+metadata/_custom_type_script = "uid://b2gw6a3ouls1n"
+
+[sub_resource type="Resource" id="Resource_1sp15"]
+script = ExtResource("5_f02t5")
+amount = 10
+metadata/_custom_type_script = "uid://s07kdho5u788"
+
+[sub_resource type="Resource" id="Resource_3ufiv"]
+script = ExtResource("6_aghl6")
+conditions = Array[ExtResource("2_l0cof")]([SubResource("Resource_4swmk")])
+effects = Array[ExtResource("4_0rmdu")]([SubResource("Resource_1sp15")])
+id = "p_starts_vowel_add"
+display_name = "Vowel Start"
+description = "If the scoring word starts with a vowel, score +10"
+hook = 1
+metadata/_custom_type_script = "uid://btk8y63doeisp"
+
+[sub_resource type="Resource" id="Resource_7yajc"]
+script = ExtResource("7_gol83")
+rule = SubResource("Resource_3ufiv")
+metadata/_custom_type_script = "uid://ocl2j7aqlaf6"
+
+[resource]
+script = ExtResource("2_e4oeb")
+id = "p_starts_vowel_add"
+title = "Vowel Start"
+description = "If the scoring word starts with a vowel, score +10"
+effects = Array[ExtResource("1_vxynd")]([SubResource("Resource_7yajc")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Score_Replay_Profile" format=3 uid="uid://bdb67p1fnw71n"]
+
+[ext_resource type="Script" uid="uid://b5vldbk2uh6g" path="res://scenes/score_pop_up/score_replay_profile.gd" id="1_5vspr"]
+
+[resource]
+script = ExtResource("1_5vspr")
+start_gap_sec = 0.5
+min_gap_sec = 0.1
+acceleration_ratio = 0.95
+final_pause_sec = 1.0
+metadata/_custom_type_script = "uid://b5vldbk2uh6g"

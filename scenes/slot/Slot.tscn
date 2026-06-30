@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bu333ppxel6t1"]
+
+[ext_resource type="Script" uid="uid://ccv8jukdx5m57" path="res://scenes/slot/slot.gd" id="1_b37e2"]
+[ext_resource type="Texture2D" uid="uid://c6jdvtdwj4xu5" path="res://arts/assets/target.png" id="2_b5a2r"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_b5a2r"]
+size = Vector2(32, 32)
+
+[node name="Slot" type="Area2D" unique_id=1723332502 groups=["dropable"]]
+z_index = 2
+script = ExtResource("1_b37e2")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=167456032]
+position = Vector2(-2.3841858e-07, 7.1525574e-07)
+texture = ExtResource("2_b5a2r")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=917368687]
+visible = false
+shape = SubResource("RectangleShape2D_b5a2r")

@@ -1,0 +1,57 @@
+[gd_scene load_steps=10 format=3 uid="uid://i71ln27jrog4"]
+
+[ext_resource type="Script" uid="uid://d08hdbr2gjtf4" path="res://scenes/game/game.gd" id="1_lyhax"]
+[ext_resource type="Script" uid="uid://xvc03vn6g2id" path="res://scenes/managers/tile_manager.gd" id="2_365ku"]
+[ext_resource type="PackedScene" uid="uid://cgiky06h52ltl" path="res://scenes/tile/Tile.tscn" id="3_gg4pt"]
+[ext_resource type="PackedScene" uid="uid://bu333ppxel6t1" path="res://scenes/slot/Slot.tscn" id="4_wnrko"]
+[ext_resource type="Script" uid="uid://fe4w4qc3wh0e" path="res://scenes/managers/deck_manager.gd" id="5_qf6a8"]
+[ext_resource type="Resource" uid="uid://dmb0rlvc566q2" path="res://data/deck/default_deck.tres" id="6_365ku"]
+[ext_resource type="Script" uid="uid://cibbmvl671fb6" path="res://scenes/managers/hand_slot_manager.gd" id="6_wnrko"]
+[ext_resource type="PackedScene" uid="uid://dvs8ry02s33j6" path="res://scenes/slot/hand_slot.tscn" id="7_56wml"]
+[ext_resource type="Script" uid="uid://d2kdu0rlckpue" path="res://scenes/managers/score_slot_manager.gd" id="7_qf6a8"]
+
+[node name="Game" type="Node2D"]
+script = ExtResource("1_lyhax")
+hand_size = null
+tile_spacing = null
+
+[node name="TileManager" type="Node2D" parent="."]
+script = ExtResource("2_365ku")
+tile_scene = ExtResource("3_gg4pt")
+
+[node name="HandAnchor" type="Node2D" parent="."]
+position = Vector2(170, 131)
+
+[node name="DeckManager" type="Node" parent="."]
+script = ExtResource("5_qf6a8")
+deck_config = ExtResource("6_365ku")
+
+[node name="HandSlotManager" type="Node2D" parent="."]
+position = Vector2(0, 2)
+script = ExtResource("6_wnrko")
+slot_scene = ExtResource("7_56wml")
+
+[node name="HandAnchor" type="Node2D" parent="HandSlotManager"]
+position = Vector2(220, 143)
+
+[node name="ScoreSlotManager" type="Node2D" parent="."]
+script = ExtResource("7_qf6a8")
+
+[node name="ScoreAnchor" type="Node2D" parent="ScoreSlotManager"]
+
+[node name="SlotManager" type="Node2D" parent="."]
+
+[node name="target" parent="SlotManager" instance=ExtResource("4_wnrko")]
+position = Vector2(312, 97)
+
+[node name="target2" parent="SlotManager" instance=ExtResource("4_wnrko")]
+position = Vector2(348, 97)
+
+[node name="target3" parent="SlotManager" instance=ExtResource("4_wnrko")]
+position = Vector2(240, 97)
+
+[node name="target4" parent="SlotManager" instance=ExtResource("4_wnrko")]
+position = Vector2(276, 97)
+
+[node name="target5" parent="SlotManager" instance=ExtResource("4_wnrko")]
+position = Vector2(384, 97)

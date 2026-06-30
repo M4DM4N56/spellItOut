@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://55v8wkgwgmeh"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_skolc"]
+[ext_resource type="Script" uid="uid://drikpr5qpr35d" path="res://scripts/upgrades/passive_condition.gd" id="2_gbb2j"]
+[ext_resource type="Script" uid="uid://nrkjnn4ti51t" path="res://scripts/upgrades/passive_effect.gd" id="3_kbjc8"]
+[ext_resource type="Script" uid="uid://de6ujs3yn38hr" path="res://scripts/passives/effects/eff_mul_discard_tag_count.gd" id="4_8xuw7"]
+[ext_resource type="Script" uid="uid://btk8y63doeisp" path="res://scripts/upgrades/rule_conditional.gd" id="5_q3n56"]
+[ext_resource type="Script" uid="uid://ocl2j7aqlaf6" path="res://scripts/upgrades/effects/effect_add_passive_rule.gd" id="6_kaodj"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="7_0m036"]
+
+[sub_resource type="Resource" id="Resource_gp3wi"]
+script = ExtResource("4_8xuw7")
+metadata/_custom_type_script = "uid://de6ujs3yn38hr"
+
+[sub_resource type="Resource" id="Resource_q5l2r"]
+script = ExtResource("5_q3n56")
+effects = Array[ExtResource("3_kbjc8")]([SubResource("Resource_gp3wi")])
+id = "p_discard_plastic_mul"
+display_name = "Reusable"
+description = "Discarded plastic tiles gives this upgrade x0.1 score"
+metadata/_custom_type_script = "uid://btk8y63doeisp"
+
+[sub_resource type="Resource" id="Resource_732el"]
+script = ExtResource("6_kaodj")
+rule = SubResource("Resource_q5l2r")
+metadata/_custom_type_script = "uid://ocl2j7aqlaf6"
+
+[resource]
+script = ExtResource("7_0m036")
+id = "p_discard_plastic_mul"
+title = "Reusable"
+description = "Discarded plastic tiles gives this upgrade x0.1 score"
+effects = Array[ExtResource("1_skolc")]([SubResource("Resource_732el")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

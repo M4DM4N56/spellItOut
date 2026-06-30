@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="Word_Length_Bonus_Config" format=3 uid="uid://88q6xlkcsjvb"]
+
+[ext_resource type="Script" uid="uid://b0j3jwlc8cchk" path="res://scripts/scoring/word length bonus/bonus_rule.gd" id="1_inurp"]
+[ext_resource type="Script" uid="uid://bdg6wwegc68c2" path="res://scripts/scoring/word length bonus/word_length_bonus_config.gd" id="2_etbp6"]
+
+[sub_resource type="Resource" id="Resource_inurp"]
+script = ExtResource("1_inurp")
+start_index = 5
+end_index = 5
+min_tiles = 6
+add_amount = 10
+display_text = "+10"
+metadata/_custom_type_script = "uid://b0j3jwlc8cchk"
+
+[sub_resource type="Resource" id="Resource_etbp6"]
+script = ExtResource("1_inurp")
+start_index = 6
+end_index = 6
+min_tiles = 7
+add_amount = 15
+display_text = "+15"
+metadata/_custom_type_script = "uid://b0j3jwlc8cchk"
+
+[sub_resource type="Resource" id="Resource_0ans3"]
+script = ExtResource("1_inurp")
+start_index = 7
+end_index = 11
+min_tiles = 8
+rule_type = 1
+mul_amount = 2
+display_text = "x2"
+metadata/_custom_type_script = "uid://b0j3jwlc8cchk"
+
+[resource]
+script = ExtResource("2_etbp6")
+rules = Array[ExtResource("1_inurp")]([SubResource("Resource_inurp"), SubResource("Resource_etbp6"), SubResource("Resource_0ans3")])
+metadata/_custom_type_script = "uid://bdg6wwegc68c2"

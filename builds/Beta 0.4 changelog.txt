@@ -1,0 +1,47 @@
++------------ Beta 0.4 CHANGELOG ------------+
+
+
+Gameplay Changes ---------------------------------------------------
+
+- changed the scoring row to only have 10 tiles (11 -> 10)
+- nerfed plastic tiles (x1.5 -> 1.25)
+
+- passive and deck fixing upgrades are now on a rarity system
+- added more passives to shop pool (28 -> 39)
+- vast majority of old passives have been tweaked in some way for the sake of balance
+- erased all old deck fixing upgrdades, increased count (23 -> 44)
+- paper and steel tiles are now obtainable with deckfixing upgrades
+
+- (re)textured EVERYTHING
+- scoring threshold scales exponentially now
+- can now only take 1 item from each shop (3 -> 1)
+- the shop now offers 3 passives and 4 deck fixers (used to be 3 of each)
+
+
+
+Technical Changes --------------------------------------------------
+
+- added a base theme for sprites to follow
+- removed many many slurs from the word validator
+- 'vowels' and 'consonants' are now mutable states of being for all tiles
+- the technical debt grows...
+
+
+
+Bugfixes -----------------------------------------------------------
+
+- Beta 0.3's Plastic E upgrade did not give any visual feedback when it was selected
+- Beta 0.3's "Litter" passive upgrade did nothing. It was completely reworked, and is now functional
+
+
+
+TODO Later ---------------------------------------------------------
+(what to expect in 0.5 and 0.6)
+
+- rebalancing (with your help!)
+- sound effects and background music (stock... for now?)
+- cut out the jankiness with the score calculation replay and scene transisitions
+- basic animations
+- game over and stats screen
+- basic pause/options menu
+	- ability to tweak score calculation speed

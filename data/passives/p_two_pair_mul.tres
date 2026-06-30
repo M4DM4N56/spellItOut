@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://cg25j5myg2fcx"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_l4epy"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_cpmdf"]
+[ext_resource type="Script" uid="uid://betry2kirfcyn" path="res://scripts/passives/rules/rule_mul_if_two_pairs.gd" id="2_nguxh"]
+[ext_resource type="Script" uid="uid://ocl2j7aqlaf6" path="res://scripts/upgrades/effects/effect_add_passive_rule.gd" id="3_x5i1c"]
+
+[sub_resource type="Resource" id="Resource_apij0"]
+script = ExtResource("2_nguxh")
+id = "p_two_pair_mul"
+display_name = "Two Pairs"
+description = "score x2 if the scoring word contains two unique pairs of letters.
+For example, BABA"
+metadata/_custom_type_script = "uid://betry2kirfcyn"
+
+[sub_resource type="Resource" id="Resource_3myb6"]
+script = ExtResource("3_x5i1c")
+rule = SubResource("Resource_apij0")
+metadata/_custom_type_script = "uid://ocl2j7aqlaf6"
+
+[resource]
+script = ExtResource("2_cpmdf")
+id = "p_two_pair_mul"
+title = "Two Pairs"
+description = "score x2 if the scoring word contains two unique pairs of letters.
+For example, BABA"
+effects = Array[ExtResource("1_l4epy")]([SubResource("Resource_3myb6")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://bu6crqvhovdax"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_3avo5"]
+[ext_resource type="Script" uid="uid://dfa61gocieot4" path="res://scripts/upgrades/effects/effect_set_letter_tags.gd" id="2_1pdtt"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_k6n80"]
+
+[sub_resource type="Resource" id="Resource_20bqc"]
+script = ExtResource("2_1pdtt")
+letter = "D"
+tag = "wooden"
+metadata/_custom_type_script = "uid://dfa61gocieot4"
+
+[sub_resource type="Resource" id="Resource_6bn3y"]
+script = ExtResource("2_1pdtt")
+letter = "E"
+tag = "wooden"
+metadata/_custom_type_script = "uid://dfa61gocieot4"
+
+[resource]
+script = ExtResource("2_k6n80")
+id = "d_wooden_de"
+title = "Wooden DE"
+description = "Turn all D and E tiles wooden
+
+Wooden tiles score x1.75 when played"
+effects = Array[ExtResource("1_3avo5")]([SubResource("Resource_20bqc"), SubResource("Resource_6bn3y")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

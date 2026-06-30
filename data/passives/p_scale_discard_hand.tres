@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://cc0k0731hjxlw"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_db6u5"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_60won"]
+[ext_resource type="Script" uid="uid://bin1qa7gies03" path="res://scripts/passives/rules/rule_scale_on_play_discard.gd" id="2_xstv0"]
+[ext_resource type="Script" uid="uid://ocl2j7aqlaf6" path="res://scripts/upgrades/effects/effect_add_passive_rule.gd" id="5_dhuhv"]
+
+[sub_resource type="Resource" id="Resource_xaodu"]
+script = ExtResource("2_xstv0")
+id = "p_scale_discard_hand"
+display_name = "Not Picky"
+description = "This upgrade gives +6 score per hand played, but -3 for every discard used."
+hook = 0
+metadata/_custom_type_script = "uid://bin1qa7gies03"
+
+[sub_resource type="Resource" id="Resource_ifurs"]
+script = ExtResource("5_dhuhv")
+rule = SubResource("Resource_xaodu")
+metadata/_custom_type_script = "uid://ocl2j7aqlaf6"
+
+[resource]
+script = ExtResource("2_60won")
+id = "p_scale_discard_hand"
+title = "Not Picky"
+description = "This upgrade gives +6 score per hand played, but -3 for every discard used."
+effects = Array[ExtResource("1_db6u5")]([SubResource("Resource_ifurs")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

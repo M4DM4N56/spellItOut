@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://vr6cpo7in4w7"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_44rff"]
+[ext_resource type="Script" uid="uid://dfa61gocieot4" path="res://scripts/upgrades/effects/effect_set_letter_tags.gd" id="2_pht54"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="3_hqk6w"]
+
+[sub_resource type="Resource" id="Resource_wf7h1"]
+script = ExtResource("2_pht54")
+letter = "E"
+metadata/_custom_type_script = "uid://dfa61gocieot4"
+
+[resource]
+script = ExtResource("3_hqk6w")
+id = "d_plastic_e"
+title = "Plastic E"
+description = "Turn all E tiles plastic
+Plastic Tiles score x1.5 held in hand.
+"
+kind = 1
+effects = Array[ExtResource("1_44rff")]([SubResource("Resource_wf7h1")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

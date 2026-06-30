@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://cc5l5b6nfpeqy"]
+
+[ext_resource type="Script" uid="uid://clsamdqdtpumi" path="res://scenes/screens/start_screen/start_screen.gd" id="1_b5mke"]
+[ext_resource type="Theme" uid="uid://cdb8jygd0drsd" path="res://arts/themes/theme.tres" id="2_cvos2"]
+[ext_resource type="FontFile" uid="uid://chepr2mcqsxg4" path="res://arts/fonts/Lato-Bold.ttf" id="3_43srr"]
+[ext_resource type="PackedScene" uid="uid://dgc64vr8hmph0" path="res://scenes/background_layer/BackgroundLayer.tscn" id="4_qdejx"]
+
+[node name="StartScreen" type="Control" unique_id=1917979304]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_b5mke")
+
+[node name="Play" type="Button" parent="." unique_id=508210220]
+layout_mode = 0
+offset_left = 240.0
+offset_top = 160.0
+offset_right = 400.0
+offset_bottom = 240.0
+theme = ExtResource("2_cvos2")
+theme_type_variation = &"ButtonBlue"
+text = "Play"
+
+[node name="Panel" type="Panel" parent="." unique_id=732245068]
+layout_mode = 0
+offset_left = 180.0
+offset_top = 40.0
+offset_right = 460.0
+offset_bottom = 120.0
+theme = ExtResource("2_cvos2")
+
+[node name="Label" type="Label" parent="." unique_id=879595844]
+layout_mode = 0
+offset_left = 190.0
+offset_top = 50.0
+offset_right = 450.0
+offset_bottom = 110.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("3_43srr")
+theme_override_font_sizes/font_size = 48
+text = "Spell It Out!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BackgroundLayer" parent="." unique_id=1851321221 instance=ExtResource("4_qdejx")]
+
+[connection signal="pressed" from="Play" to="." method="_on_play_pressed"]

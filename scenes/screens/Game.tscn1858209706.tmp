@@ -1,0 +1,44 @@
+[gd_scene load_steps=6 format=3 uid="uid://i71ln27jrog4"]
+
+[ext_resource type="Script" uid="uid://d08hdbr2gjtf4" path="res://scenes/game/game.gd" id="1_lyhax"]
+[ext_resource type="Script" uid="uid://xvc03vn6g2id" path="res://scenes/managers/tile_manager.gd" id="2_365ku"]
+[ext_resource type="PackedScene" uid="uid://cgiky06h52ltl" path="res://scenes/tile/Tile.tscn" id="3_gg4pt"]
+[ext_resource type="PackedScene" uid="uid://bu333ppxel6t1" path="res://scenes/slot/Slot.tscn" id="4_wnrko"]
+[ext_resource type="Script" uid="uid://fe4w4qc3wh0e" path="res://scenes/managers/deck_manager.gd" id="5_qf6a8"]
+
+[node name="Game" type="Node2D"]
+script = ExtResource("1_lyhax")
+
+[node name="TileManager" type="Node2D" parent="."]
+script = ExtResource("2_365ku")
+
+[node name="tile" parent="TileManager" instance=ExtResource("3_gg4pt")]
+position = Vector2(276, 139)
+
+[node name="tile2" parent="TileManager" instance=ExtResource("3_gg4pt")]
+position = Vector2(348, 139)
+
+[node name="tile3" parent="TileManager" instance=ExtResource("3_gg4pt")]
+position = Vector2(312, 139)
+
+[node name="SlotManager" type="Node2D" parent="."]
+
+[node name="target" parent="SlotManager" instance=ExtResource("4_wnrko")]
+position = Vector2(312, 97)
+
+[node name="target2" parent="SlotManager" instance=ExtResource("4_wnrko")]
+position = Vector2(348, 97)
+
+[node name="target3" parent="SlotManager" instance=ExtResource("4_wnrko")]
+position = Vector2(240, 97)
+
+[node name="target4" parent="SlotManager" instance=ExtResource("4_wnrko")]
+position = Vector2(276, 97)
+
+[node name="target5" parent="SlotManager" instance=ExtResource("4_wnrko")]
+position = Vector2(384, 97)
+
+[node name="HandAnchor" type="Node2D" parent="."]
+
+[node name="DeckManager" type="Node" parent="."]
+script = ExtResource("5_qf6a8")

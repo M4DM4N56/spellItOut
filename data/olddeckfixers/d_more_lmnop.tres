@@ -1,0 +1,40 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://dfxyq0aj8nst8"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_c8hsn"]
+[ext_resource type="Script" uid="uid://d1l0vekmf34re" path="res://scripts/upgrades/effects/effect_adjust_letter_count.gd" id="2_08c7i"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_qcfge"]
+
+[sub_resource type="Resource" id="Resource_2gvlh"]
+script = ExtResource("2_08c7i")
+letter = "L"
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[sub_resource type="Resource" id="Resource_ti7ue"]
+script = ExtResource("2_08c7i")
+letter = "M"
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[sub_resource type="Resource" id="Resource_givyb"]
+script = ExtResource("2_08c7i")
+letter = "N"
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[sub_resource type="Resource" id="Resource_gnqga"]
+script = ExtResource("2_08c7i")
+letter = "O"
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[sub_resource type="Resource" id="Resource_0wghe"]
+script = ExtResource("2_08c7i")
+letter = "P"
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[resource]
+script = ExtResource("2_qcfge")
+id = "d_more_lmnop"
+title = "more LMNOP"
+description = "Adds one L, M, N, O, and P tile to your deck."
+kind = 1
+repeatable = true
+effects = Array[ExtResource("1_c8hsn")]([SubResource("Resource_2gvlh"), SubResource("Resource_ti7ue"), SubResource("Resource_givyb"), SubResource("Resource_gnqga"), SubResource("Resource_0wghe")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://cmdtq4meks3gp"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_nmi4b"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_f6t26"]
+[ext_resource type="Script" uid="uid://d1l0vekmf34re" path="res://scripts/upgrades/effects/effect_adjust_letter_count.gd" id="2_uv6h5"]
+
+[sub_resource type="Resource" id="Resource_hi4cd"]
+script = ExtResource("2_uv6h5")
+letter = "C"
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[sub_resource type="Resource" id="Resource_8jee0"]
+script = ExtResource("2_uv6h5")
+letter = "H"
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[resource]
+script = ExtResource("2_f6t26")
+id = "d_more_ch"
+title = "More CH"
+description = "Add one C and H tile to your deck"
+kind = 1
+repeatable = true
+effects = Array[ExtResource("1_nmi4b")]([SubResource("Resource_hi4cd"), SubResource("Resource_8jee0")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

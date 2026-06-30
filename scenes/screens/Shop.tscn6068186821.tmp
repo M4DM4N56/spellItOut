@@ -1,0 +1,113 @@
+[gd_scene format=3 uid="uid://ugo2aoqbbepi"]
+
+[ext_resource type="Script" uid="uid://bmw61rbe1wq8j" path="res://scenes/screens/shop.gd" id="1_wdyig"]
+[ext_resource type="PackedScene" uid="uid://cqu35o6fg3mut" path="res://scenes/upgrade_cards/upgrade_card.tscn" id="2_36r0g"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://data/upgrades/upgrade_data.gd" id="3_ho51x"]
+[ext_resource type="Resource" uid="uid://bmnekcwd6232v" path="res://data/upgrades/u_retrigger_3.tres" id="4_jn06g"]
+[ext_resource type="Resource" uid="uid://dgys1bqfkm6e4" path="res://data/upgrades/u_double_o.tres" id="5_ftoah"]
+[ext_resource type="Resource" uid="uid://o4bk282hrx8t" path="res://data/upgrades/u_ends_y.tres" id="6_73lfr"]
+[ext_resource type="Resource" uid="uid://dcf5ohtafn1jg" path="res://data/upgrades/u_flat_30.tres" id="7_h3vnp"]
+[ext_resource type="Resource" uid="uid://bbowqta1mhq36" path="res://data/upgrades/effects/d_wooden_t.tres" id="8_s5y8u"]
+[ext_resource type="Resource" uid="uid://cp05qmdxs7st3" path="res://data/upgrades/effects/d_change_q_to_qu.tres" id="9_wlkwl"]
+[ext_resource type="Resource" uid="uid://xe63yethn6ht" path="res://data/upgrades/effects/d_steel_o.tres" id="10_luhs3"]
+[ext_resource type="Resource" uid="uid://xk2x7hnh21e6" path="res://data/upgrades/effects/d_double_m.tres" id="11_2t74i"]
+[ext_resource type="Resource" uid="uid://c6ku4ykltag8c" path="res://data/upgrades/effects/d_halve_r.tres" id="12_eeht8"]
+
+[node name="Shop" type="Control" unique_id=760711462]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_wdyig")
+upgrade_card_scene = ExtResource("2_36r0g")
+passive_pool = Array[ExtResource("3_ho51x")]([ExtResource("4_jn06g"), ExtResource("5_ftoah"), ExtResource("6_73lfr"), ExtResource("7_h3vnp")])
+deck_pool = Array[ExtResource("3_ho51x")]([ExtResource("8_s5y8u"), ExtResource("9_wlkwl"), ExtResource("10_luhs3"), ExtResource("11_2t74i"), ExtResource("12_eeht8")])
+
+[node name="Choose3Label" type="Label" parent="." unique_id=2137194256]
+layout_mode = 0
+offset_left = 200.0
+offset_top = 31.0
+offset_right = 424.0
+offset_bottom = 65.0
+text = "Choose up to 3 upgrades"
+horizontal_alignment = 1
+
+[node name="ShopUpgradePositions" type="Node2D" parent="." unique_id=1345931803]
+
+[node name="P0" type="Marker2D" parent="ShopUpgradePositions" unique_id=480031679]
+position = Vector2(301, 134)
+
+[node name="P1" type="Marker2D" parent="ShopUpgradePositions" unique_id=675466927]
+position = Vector2(416, 132)
+
+[node name="P2" type="Marker2D" parent="ShopUpgradePositions" unique_id=1750337262]
+position = Vector2(300, 199)
+
+[node name="P3" type="Marker2D" parent="ShopUpgradePositions" unique_id=1409637001]
+position = Vector2(417, 200)
+
+[node name="P4" type="Marker2D" parent="ShopUpgradePositions" unique_id=651236841]
+position = Vector2(300, 269)
+
+[node name="P5" type="Marker2D" parent="ShopUpgradePositions" unique_id=730880582]
+position = Vector2(418, 267)
+
+[node name="EquippedUpgradePositions" type="Node2D" parent="." unique_id=1342231048]
+
+[node name="S0" type="Marker2D" parent="EquippedUpgradePositions" unique_id=1657089561]
+position = Vector2(57, 178)
+
+[node name="S1" type="Marker2D" parent="EquippedUpgradePositions" unique_id=184029996]
+position = Vector2(161, 178)
+
+[node name="S2" type="Marker2D" parent="EquippedUpgradePositions" unique_id=1717733354]
+position = Vector2(57, 230)
+
+[node name="S3" type="Marker2D" parent="EquippedUpgradePositions" unique_id=1631864181]
+position = Vector2(161, 230)
+
+[node name="S4" type="Marker2D" parent="EquippedUpgradePositions" unique_id=387906651]
+position = Vector2(57, 282)
+
+[node name="S5" type="Marker2D" parent="EquippedUpgradePositions" unique_id=1321012688]
+position = Vector2(161, 282)
+
+[node name="Cards" type="Node2D" parent="." unique_id=194628696]
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=1633385366]
+
+[node name="PicksLabel" type="Label" parent="UI" unique_id=425481544]
+offset_left = 500.0
+offset_top = 210.0
+offset_right = 540.0
+offset_bottom = 233.0
+
+[node name="NextButton" type="Button" parent="UI" unique_id=2110320226]
+offset_left = 494.0
+offset_top = 240.0
+offset_right = 598.0
+offset_bottom = 283.0
+text = "Next Round"
+
+[node name="EquippedUI" type="Node2D" parent="." unique_id=1817258152]
+
+[node name="UpgradeCards" type="Node2D" parent="." unique_id=404334543]
+visible = false
+
+[node name="UpgradeCard" parent="UpgradeCards" unique_id=1313405028 instance=ExtResource("2_36r0g")]
+position = Vector2(57, 282)
+
+[node name="UpgradeCard2" parent="UpgradeCards" unique_id=1473844124 instance=ExtResource("2_36r0g")]
+position = Vector2(161, 282)
+
+[node name="UpgradeCard3" parent="UpgradeCards" unique_id=884100178 instance=ExtResource("2_36r0g")]
+position = Vector2(57, 230)
+
+[node name="UpgradeCard4" parent="UpgradeCards" unique_id=118662028 instance=ExtResource("2_36r0g")]
+position = Vector2(161, 230)
+
+[node name="UpgradeCard5" parent="UpgradeCards" unique_id=1947063958 instance=ExtResource("2_36r0g")]
+position = Vector2(57, 178)
+
+[node name="UpgradeCard6" parent="UpgradeCards" unique_id=1620610079 instance=ExtResource("2_36r0g")]
+position = Vector2(161, 178)
+
+[connection signal="pressed" from="UI/NextButton" to="." method="_on_next_pressed"]

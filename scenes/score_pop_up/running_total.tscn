@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://c53ay83k1j8es"]
+
+[ext_resource type="Script" uid="uid://dbcbr1xbu7yux" path="res://scenes/score_pop_up/running_total_hud.gd" id="1_efx1r"]
+[ext_resource type="Texture2D" uid="uid://dxgc32pesogwd" path="res://assets/arts/spritesheet_popup_dark_green.png" id="2_h2eno"]
+[ext_resource type="FontFile" uid="uid://bo55r4w1n36s0" path="res://assets/fonts/TeachersStudent-Regular.ttf" id="3_fj5li"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8gqg3"]
+atlas = ExtResource("2_h2eno")
+region = Rect2(0, 0, 120, 60)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d45nl"]
+atlas = ExtResource("2_h2eno")
+region = Rect2(120, 0, 120, 60)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lb8pg"]
+atlas = ExtResource("2_h2eno")
+region = Rect2(240, 0, 120, 60)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gsoq3"]
+atlas = ExtResource("2_h2eno")
+region = Rect2(360, 0, 120, 60)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qoojo"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8gqg3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d45nl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lb8pg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gsoq3")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="RunningTotal" type="Node2D" unique_id=339909812]
+scale = Vector2(0.6, 0.6)
+script = ExtResource("1_efx1r")
+
+[node name="BG" type="AnimatedSprite2D" parent="." unique_id=690865320]
+sprite_frames = SubResource("SpriteFrames_qoojo")
+autoplay = "default"
+frame_progress = 0.92841965
+
+[node name="SumLabel" type="Label" parent="." unique_id=86807102]
+offset_left = -45.0
+offset_top = -23.0
+offset_right = 46.0
+offset_bottom = 23.0
+theme_override_fonts/font = ExtResource("3_fj5li")
+theme_override_font_sizes/font_size = 60
+text = "+40"
+horizontal_alignment = 1
+vertical_alignment = 1

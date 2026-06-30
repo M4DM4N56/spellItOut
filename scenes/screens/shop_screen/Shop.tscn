@@ -1,0 +1,212 @@
+[gd_scene format=3 uid="uid://ugo2aoqbbepi"]
+
+[ext_resource type="Script" uid="uid://bmw61rbe1wq8j" path="res://scenes/screens/shop_screen/shop.gd" id="1_wdyig"]
+[ext_resource type="PackedScene" uid="uid://cqu35o6fg3mut" path="res://scenes/upgrade_cards/upgrade_card.tscn" id="2_36r0g"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="3_ho51x"]
+[ext_resource type="PackedScene" uid="uid://53fw4xe4jwcl" path="res://scenes/upgrade_cards/equipped_passive_slot.tscn" id="3_jn06g"]
+[ext_resource type="Resource" uid="uid://bfevx7r2kbjhi" path="res://data/passives/p_flat_20.tres" id="5_1kkfa"]
+[ext_resource type="Resource" uid="uid://dwst78vnp5yi1" path="res://data/passives/p_add_after_tile_four.tres" id="6_qaodv"]
+[ext_resource type="Resource" uid="uid://d3ybqkov6405h" path="res://data/passives/p_disc_g_add_2.tres" id="7_1kkfa"]
+[ext_resource type="Resource" uid="uid://c0j5rtv8ssa0h" path="res://data/passives/p_add_by_paper_in_word.tres" id="7_vn102"]
+[ext_resource type="Resource" uid="uid://cc0k0731hjxlw" path="res://data/passives/p_scale_discard_hand.tres" id="8_m1kor"]
+[ext_resource type="Resource" uid="uid://bvofeb3yn3p7a" path="res://data/passives/p_add_steel.tres" id="9_e2nts"]
+[ext_resource type="Resource" uid="uid://d35k5c8ogd6j6" path="res://data/passives/p_len_7_mul.tres" id="10_tmpht"]
+[ext_resource type="Resource" uid="uid://40p6468ydwjp" path="res://data/passives/p_last_hand_mul.tres" id="11_tmpht"]
+[ext_resource type="Resource" uid="uid://cmry3larjacrg" path="res://data/passives/p_discard_paper_mul.tres" id="12_rhigd"]
+[ext_resource type="Resource" uid="uid://s2xft5f48ix7" path="res://data/passives/p_starts_vowel_add.tres" id="13_hcioj"]
+[ext_resource type="PackedScene" uid="uid://b4ndlfijsj1pr" path="res://scenes/equipped_passives_panel/equipped_passives_panel.tscn" id="14_ftoah"]
+[ext_resource type="Resource" uid="uid://b8l78e6uoowkr" path="res://data/passives/p_length_5_add.tres" id="15_n3t02"]
+[ext_resource type="Resource" uid="uid://cg25j5myg2fcx" path="res://data/passives/p_two_pair_mul.tres" id="16_f1m43"]
+[ext_resource type="Resource" uid="uid://bnvtgieynm4a" path="res://data/passives/p_everything_is_vowel.tres" id="16_qucjn"]
+[ext_resource type="Resource" uid="uid://hdnyn34kbjed" path="res://data/passives/p_repeat_word_mul.tres" id="17_am3ll"]
+[ext_resource type="Resource" uid="uid://bdwkfibe8crnl" path="res://data/passives/p_first_three_tile_add.tres" id="17_w080d"]
+[ext_resource type="Resource" uid="uid://d1kdyiwbdkl3f" path="res://data/passives/p_more_vowels_than_consonants.tres" id="18_jln5g"]
+[ext_resource type="Resource" uid="uid://bonv1qfx8jeim" path="res://data/passives/p_first_tile_add.tres" id="18_u6lq8"]
+[ext_resource type="Resource" uid="uid://d0gw6hvt02kw0" path="res://data/passives/p_retrigger_lmnop.tres" id="19_pg0xt"]
+[ext_resource type="Resource" uid="uid://oxrb6fye1umd" path="res://data/passives/p_vowels_add.tres" id="20_4y0y1"]
+[ext_resource type="Resource" uid="uid://bmm3xcm6shvbc" path="res://data/passives/p_above_avg_mul.tres" id="22_oyrol"]
+[ext_resource type="Resource" uid="uid://c7shjrr5mdpbm" path="res://data/passives/p_three_count_add.tres" id="23_yyo7v"]
+[ext_resource type="Resource" uid="uid://54plxkgfrtqk" path="res://data/passives/p_consistency_add.tres" id="24_4hbm0"]
+[ext_resource type="Resource" uid="uid://dpwot7uynms0o" path="res://data/passives/p_mul_dgnrs.tres" id="24_l4vew"]
+[ext_resource type="Resource" uid="uid://55v8wkgwgmeh" path="res://data/passives/p_discard_plastic_mul.tres" id="25_hnwtp"]
+[ext_resource type="Resource" uid="uid://vn5rwuqyxevb" path="res://data/passives/p_mul_over_deck_default_count.tres" id="26_n06tf"]
+[ext_resource type="Resource" uid="uid://x05iry7onxmo" path="res://data/passives/p_add_by_under_threshold.tres" id="27_aivvo"]
+[ext_resource type="Resource" uid="uid://xj4q0jjs5jov" path="res://data/passives/p_rtr_final_wooden.tres" id="28_2be1h"]
+[ext_resource type="Resource" uid="uid://b87dhav2mly0d" path="res://data/passives/p_better_Qs.tres" id="28_nldea"]
+[ext_resource type="Resource" uid="uid://c4b33alr7ysku" path="res://data/passives/p_scale_mul_plastic.tres" id="29_judb0"]
+[ext_resource type="Resource" uid="uid://hb1hybhafiax" path="res://data/passives/p_rtr_steel.tres" id="29_slovj"]
+[ext_resource type="Resource" uid="uid://bop5sjoe8g6eo" path="res://data/passives/p_discard_xyz_mul.tres" id="30_icmf0"]
+[ext_resource type="Resource" uid="uid://dm4qekrp103v6" path="res://data/passives/p_rtr_vowels.tres" id="30_tgr0h"]
+[ext_resource type="Resource" uid="uid://pp6moixyyijo" path="res://data/passives/p_snip_first_discard.tres" id="31_j6fn5"]
+[ext_resource type="Resource" uid="uid://cusb3l5emq8xm" path="res://data/passives/p_scale_mul_paper.tres" id="32_7yl62"]
+[ext_resource type="Resource" uid="uid://c3qo5o103p7b7" path="res://data/passives/p_unique_letters_rtr.tres" id="38_g64io"]
+[ext_resource type="Resource" uid="uid://crt47plel8lou" path="res://data/passives/p_unused_slots_add.tres" id="39_u0a18"]
+[ext_resource type="Resource" uid="uid://d1lu6w76gqs6l" path="res://data/passives/p_upgraded_hand_add.tres" id="40_bvo54"]
+[ext_resource type="Resource" uid="uid://c6y6brlfx35hr" path="res://data/passives/p_vowels_in_hand_mul.tres" id="42_kqawk"]
+[ext_resource type="Resource" uid="uid://c78mx0evwua0w" path="res://data/deckfixers/d_add_bc.tres" id="43_cugq8"]
+[ext_resource type="Resource" uid="uid://l3o33qdfyf56" path="res://data/deckfixers/d_add_bp.tres" id="44_34vdo"]
+[ext_resource type="Resource" uid="uid://doxmmnk1jvuci" path="res://data/deckfixers/d_add_ch.tres" id="45_orjf8"]
+[ext_resource type="Resource" uid="uid://bf3tsactlko7o" path="res://data/deckfixers/d_add_dr.tres" id="46_87vai"]
+[ext_resource type="Resource" uid="uid://cbmo2yigy0bj7" path="res://data/deckfixers/d_add_dt.tres" id="47_12jaf"]
+[ext_resource type="Resource" uid="uid://bykmw0pgdqhwq" path="res://data/deckfixers/d_add_fv.tres" id="48_wban3"]
+[ext_resource type="Resource" uid="uid://ewiva2acu1kc" path="res://data/deckfixers/d_add_fw.tres" id="49_dd67w"]
+[ext_resource type="Resource" uid="uid://ddp1a1tcjhn10" path="res://data/deckfixers/d_add_hm.tres" id="50_ew2ce"]
+[ext_resource type="Resource" uid="uid://bw58um2knsmf8" path="res://data/deckfixers/d_add_jq.tres" id="51_fbhuy"]
+[ext_resource type="Resource" uid="uid://bir8dhqton1wr" path="res://data/deckfixers/d_add_jx.tres" id="52_26110"]
+[ext_resource type="Resource" uid="uid://c7lw5m1w6fe4e" path="res://data/deckfixers/d_add_kg.tres" id="53_qkk4m"]
+[ext_resource type="Resource" uid="uid://crehubddm3jl8" path="res://data/deckfixers/d_add_ky.tres" id="54_1wemp"]
+[ext_resource type="Resource" uid="uid://be4l8u65yblrr" path="res://data/deckfixers/d_add_mn.tres" id="55_v10nf"]
+[ext_resource type="PackedScene" uid="uid://dgc64vr8hmph0" path="res://scenes/background_layer/BackgroundLayer.tscn" id="56_1rb4n"]
+[ext_resource type="Resource" uid="uid://0fj5lfdgyaeg" path="res://data/deckfixers/d_add_pl.tres" id="56_3wohn"]
+[ext_resource type="Theme" uid="uid://cdb8jygd0drsd" path="res://assets/themes/theme.tres" id="57_d4ag5"]
+[ext_resource type="Resource" uid="uid://dkxcpf7c2rn2h" path="res://data/deckfixers/d_add_qu.tres" id="57_ml63v"]
+[ext_resource type="Resource" uid="uid://dehtofvvmv28m" path="res://data/deckfixers/d_add_ry.tres" id="58_2bs2c"]
+[ext_resource type="Resource" uid="uid://b67tixst5dw3b" path="res://data/deckfixers/d_add_SZ.tres" id="59_8wnqx"]
+[ext_resource type="Resource" uid="uid://dcxd3fs473vwb" path="res://data/deckfixers/d_add_vy.tres" id="60_5j6gi"]
+[ext_resource type="Resource" uid="uid://c5ksok4trcxk4" path="res://data/deckfixers/d_add_wq.tres" id="61_bpf1u"]
+[ext_resource type="Resource" uid="uid://c065c0rd16865" path="res://data/deckfixers/d_add_xz.tres" id="62_2vi63"]
+[ext_resource type="Resource" uid="uid://8cn74b715luv" path="res://data/deckfixers/d_paper_abc.tres" id="63_qqlxp"]
+[ext_resource type="Resource" uid="uid://2bpo75p5bgi3" path="res://data/deckfixers/d_paper_be.tres" id="64_13bmk"]
+[ext_resource type="Resource" uid="uid://wdjn17pu5p0f" path="res://data/deckfixers/d_paper_dt.tres" id="65_y0bhn"]
+[ext_resource type="Resource" uid="uid://b6atrjinytusw" path="res://data/deckfixers/d_paper_fr.tres" id="66_02djb"]
+[ext_resource type="Resource" uid="uid://b6tioi4t8cjqg" path="res://data/deckfixers/d_paper_hi.tres" id="67_rrbue"]
+[ext_resource type="Resource" uid="uid://j1aca4f7ojec" path="res://data/deckfixers/d_paper_kl.tres" id="68_huh1d"]
+[ext_resource type="Resource" uid="uid://7l8jdecdtaaw" path="res://data/deckfixers/d_paper_ms.tres" id="69_clngp"]
+[ext_resource type="Resource" uid="uid://cmbpghmg2vdyl" path="res://data/deckfixers/d_paper_op.tres" id="70_gnmuq"]
+[ext_resource type="Resource" uid="uid://gu4w5m22ag0y" path="res://data/deckfixers/d_plastic_cy.tres" id="71_wmwco"]
+[ext_resource type="Resource" uid="uid://du65l2b0xfeq1" path="res://data/deckfixers/d_plastic_fw.tres" id="72_v2xyv"]
+[ext_resource type="Resource" uid="uid://xdriy6g0i6on" path="res://data/deckfixers/d_plastic_hv.tres" id="73_pxg22"]
+[ext_resource type="Resource" uid="uid://rwn570h4yxfq" path="res://data/deckfixers/d_plastic_pu.tres" id="74_5qiea"]
+[ext_resource type="Resource" uid="uid://di2rjmjkhufc8" path="res://data/deckfixers/d_steel_aw.tres" id="75_o2q27"]
+[ext_resource type="Resource" uid="uid://daxh4bj1jvd1" path="res://data/deckfixers/d_steel_dy.tres" id="76_n0d8r"]
+[ext_resource type="Resource" uid="uid://c4873b3wwhre5" path="res://data/deckfixers/d_steel_et.tres" id="77_ghwmk"]
+[ext_resource type="Resource" uid="uid://dcg6fwab4vf1i" path="res://data/deckfixers/d_steel_gs.tres" id="78_f74jx"]
+[ext_resource type="Resource" uid="uid://dalhpsq7hcxrt" path="res://data/deckfixers/d_steel_hr.tres" id="79_apf2p"]
+[ext_resource type="Resource" uid="uid://8qs3i76ptp3q" path="res://data/deckfixers/d_steel_ln.tres" id="80_a42e1"]
+[ext_resource type="Resource" uid="uid://i80x67mweuyp" path="res://data/deckfixers/d_wooden_ar.tres" id="81_32qsn"]
+[ext_resource type="Resource" uid="uid://bu6crqvhovdax" path="res://data/deckfixers/d_wooden_de.tres" id="82_fkwfm"]
+[ext_resource type="Resource" uid="uid://b6n3ya02kydci" path="res://data/deckfixers/d_wooden_gy.tres" id="83_ciabj"]
+[ext_resource type="Resource" uid="uid://b62orrmmn6njr" path="res://data/deckfixers/d_wooden_ht.tres" id="84_hrqal"]
+[ext_resource type="Resource" uid="uid://br7civn8md6m2" path="res://data/deckfixers/d_wooden_ln.tres" id="85_koilo"]
+[ext_resource type="Resource" uid="uid://bxfubmuwt3olg" path="res://data/deckfixers/d_wooden_sw.tres" id="86_fhopb"]
+
+[node name="Shop" type="Control" unique_id=760711462]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_wdyig")
+upgrade_card_scene = ExtResource("2_36r0g")
+equipped_slot_scene = ExtResource("3_jn06g")
+passive_pool = Array[ExtResource("3_ho51x")]([ExtResource("22_oyrol"), ExtResource("6_qaodv"), ExtResource("7_vn102"), ExtResource("27_aivvo"), ExtResource("9_e2nts"), ExtResource("28_nldea"), ExtResource("24_4hbm0"), ExtResource("12_rhigd"), ExtResource("25_hnwtp"), ExtResource("30_icmf0"), ExtResource("7_1kkfa"), ExtResource("16_qucjn"), ExtResource("17_w080d"), ExtResource("18_u6lq8"), ExtResource("5_1kkfa"), ExtResource("11_tmpht"), ExtResource("15_n3t02"), ExtResource("10_tmpht"), ExtResource("18_jln5g"), ExtResource("24_l4vew"), ExtResource("26_n06tf"), ExtResource("17_am3ll"), ExtResource("19_pg0xt"), ExtResource("28_2be1h"), ExtResource("29_slovj"), ExtResource("30_tgr0h"), ExtResource("8_m1kor"), ExtResource("32_7yl62"), ExtResource("29_judb0"), ExtResource("31_j6fn5"), ExtResource("13_hcioj"), ExtResource("23_yyo7v"), ExtResource("16_f1m43"), ExtResource("38_g64io"), ExtResource("39_u0a18"), ExtResource("40_bvo54"), ExtResource("20_4y0y1"), ExtResource("42_kqawk")])
+deck_pool = Array[ExtResource("3_ho51x")]([ExtResource("43_cugq8"), ExtResource("44_34vdo"), ExtResource("45_orjf8"), ExtResource("46_87vai"), ExtResource("47_12jaf"), ExtResource("48_wban3"), ExtResource("49_dd67w"), ExtResource("50_ew2ce"), ExtResource("51_fbhuy"), ExtResource("52_26110"), ExtResource("53_qkk4m"), ExtResource("54_1wemp"), ExtResource("55_v10nf"), ExtResource("56_3wohn"), ExtResource("57_ml63v"), ExtResource("58_2bs2c"), ExtResource("59_8wnqx"), ExtResource("60_5j6gi"), ExtResource("61_bpf1u"), ExtResource("62_2vi63"), ExtResource("63_qqlxp"), ExtResource("64_13bmk"), ExtResource("65_y0bhn"), ExtResource("66_02djb"), ExtResource("67_rrbue"), ExtResource("68_huh1d"), ExtResource("69_clngp"), ExtResource("70_gnmuq"), ExtResource("71_wmwco"), ExtResource("72_v2xyv"), ExtResource("73_pxg22"), ExtResource("74_5qiea"), ExtResource("75_o2q27"), ExtResource("76_n0d8r"), ExtResource("77_ghwmk"), ExtResource("78_f74jx"), ExtResource("79_apf2p"), ExtResource("80_a42e1"), ExtResource("81_32qsn"), ExtResource("82_fkwfm"), ExtResource("83_ciabj"), ExtResource("84_hrqal"), ExtResource("85_koilo"), ExtResource("86_fhopb")])
+max_picks = 1
+
+[node name="Panel" type="Panel" parent="." unique_id=522861503]
+layout_mode = 0
+offset_left = 260.0
+offset_top = -8.0
+offset_right = 540.0
+offset_bottom = 328.0
+mouse_filter = 2
+theme = ExtResource("57_d4ag5")
+
+[node name="DeckLabel" type="Label" parent="." unique_id=234950450]
+layout_mode = 0
+offset_left = 439.0
+offset_top = 70.0
+offset_right = 493.0
+offset_bottom = 96.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+text = "Deck"
+horizontal_alignment = 1
+
+[node name="UpgradesLabel" type="Label" parent="." unique_id=1407404408]
+layout_mode = 0
+offset_left = 291.0
+offset_top = 70.0
+offset_right = 377.0
+offset_bottom = 97.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+text = "Upgrades"
+horizontal_alignment = 1
+
+[node name="PickOneLabel" type="Label" parent="." unique_id=2137194256]
+layout_mode = 0
+offset_left = 326.0
+offset_top = 12.0
+offset_right = 474.0
+offset_bottom = 38.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+text = "Pick One Upgrade"
+horizontal_alignment = 1
+
+[node name="ShopUpgradePositions" type="Node2D" parent="." unique_id=1345931803]
+
+[node name="P0" type="Marker2D" parent="ShopUpgradePositions" unique_id=480031679]
+position = Vector2(334, 130)
+
+[node name="P1" type="Marker2D" parent="ShopUpgradePositions" unique_id=675466927]
+position = Vector2(334, 182)
+
+[node name="P2" type="Marker2D" parent="ShopUpgradePositions" unique_id=1750337262]
+position = Vector2(334, 234)
+
+[node name="P3" type="Marker2D" parent="ShopUpgradePositions" unique_id=1409637001]
+position = Vector2(466, 234)
+
+[node name="P4" type="Marker2D" parent="ShopUpgradePositions" unique_id=651236841]
+position = Vector2(466, 130)
+
+[node name="P5" type="Marker2D" parent="ShopUpgradePositions" unique_id=730880582]
+position = Vector2(466, 182)
+
+[node name="P6" type="Marker2D" parent="ShopUpgradePositions" unique_id=711798743]
+position = Vector2(466, 286)
+
+[node name="Cards" type="Node2D" parent="." unique_id=194628696]
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=1633385366]
+
+[node name="PicksLabel" type="Label" parent="UI" unique_id=425481544]
+offset_left = 559.0
+offset_top = 206.0
+offset_right = 599.0
+offset_bottom = 229.0
+
+[node name="NextButton" type="Button" parent="UI" unique_id=2110320226]
+offset_left = 552.0
+offset_top = 241.0
+offset_right = 621.0
+offset_bottom = 302.0
+theme = ExtResource("57_d4ag5")
+text = "Next 
+Round"
+
+[node name="EquippedPanel" type="Panel" parent="UI" unique_id=537674352]
+offset_left = -8.0
+offset_top = 91.0
+offset_right = 240.0
+offset_bottom = 301.0
+mouse_filter = 2
+theme = ExtResource("57_d4ag5")
+
+[node name="EquippedPassivesPanel" parent="UI/EquippedPanel" unique_id=1246698969 instance=ExtResource("14_ftoah")]
+position = Vector2(126, 109)
+
+[node name="Label" type="Label" parent="UI/EquippedPanel" unique_id=640210666]
+layout_mode = 0
+offset_left = 93.0
+offset_top = 7.0
+offset_right = 163.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+text = "Upgrades"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EquippedPassivesPanel" parent="." unique_id=622312282 instance=ExtResource("14_ftoah")]
+visible = false
+position = Vector2(118, 200)
+
+[node name="BackgroundLayer" parent="." unique_id=1851321221 instance=ExtResource("56_1rb4n")]
+
+[connection signal="pressed" from="UI/NextButton" to="." method="_on_next_pressed"]

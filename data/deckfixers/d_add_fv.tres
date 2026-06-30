@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://bykmw0pgdqhwq"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_rhy5a"]
+[ext_resource type="Script" uid="uid://d1l0vekmf34re" path="res://scripts/upgrades/effects/effect_adjust_letter_count.gd" id="2_xm3is"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="3_nclpd"]
+
+[sub_resource type="Resource" id="Resource_xlsdh"]
+script = ExtResource("2_xm3is")
+letter = "F"
+delta = 2
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[sub_resource type="Resource" id="Resource_xb5q6"]
+script = ExtResource("2_xm3is")
+letter = "V"
+delta = 2
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[resource]
+script = ExtResource("3_nclpd")
+id = "d_add_fv"
+title = "Add 2 FV"
+description = "Add +2 F tiles and +2 V tiles to your deck"
+kind = 1
+effects = Array[ExtResource("1_rhy5a")]([SubResource("Resource_xlsdh"), SubResource("Resource_xb5q6")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

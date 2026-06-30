@@ -1,0 +1,180 @@
+[gd_scene format=3 uid="uid://i71ln27jrog4"]
+
+[ext_resource type="Script" uid="uid://d08hdbr2gjtf4" path="res://scenes/screens/game_screen/game.gd" id="1_lyhax"]
+[ext_resource type="Script" uid="uid://xvc03vn6g2id" path="res://scripts/managers/tile_manager.gd" id="2_365ku"]
+[ext_resource type="PackedScene" uid="uid://dn1hmbkdkv8p5" path="res://scripts/scoring/ScoreEngine.tscn" id="2_pmcmx"]
+[ext_resource type="PackedScene" uid="uid://cgiky06h52ltl" path="res://scenes/tile/Tile.tscn" id="3_gg4pt"]
+[ext_resource type="Script" uid="uid://bkdr4hl0spft1" path="res://scripts/stats/stats_tracker.gd" id="5_jyl5g"]
+[ext_resource type="Script" uid="uid://fe4w4qc3wh0e" path="res://scripts/managers/deck_manager.gd" id="5_qf6a8"]
+[ext_resource type="Resource" uid="uid://dmb0rlvc566q2" path="res://data/configs/default_deck.tres" id="6_365ku"]
+[ext_resource type="Script" uid="uid://cibbmvl671fb6" path="res://scripts/managers/hand_slot_manager.gd" id="6_wnrko"]
+[ext_resource type="PackedScene" uid="uid://dvs8ry02s33j6" path="res://scenes/slot/hand_slot.tscn" id="7_56wml"]
+[ext_resource type="Script" uid="uid://d2kdu0rlckpue" path="res://scripts/managers/score_slot_manager.gd" id="7_qf6a8"]
+[ext_resource type="PackedScene" uid="uid://bnotb5ufantwn" path="res://scenes/slot/score_slot.tscn" id="9_56wml"]
+[ext_resource type="FontFile" uid="uid://chepr2mcqsxg4" path="res://assets/fonts/Lato-Bold.ttf" id="10_56wml"]
+[ext_resource type="PackedScene" uid="uid://b4ndlfijsj1pr" path="res://scenes/equipped_passives_panel/equipped_passives_panel.tscn" id="12_7cwnf"]
+[ext_resource type="Script" uid="uid://db22v5eu5migm" path="res://scenes/ScoreReplayController/score_replay_controller.gd" id="13_yilvo"]
+[ext_resource type="PackedScene" uid="uid://d2mnrpxikb0ya" path="res://scenes/score_pop_up/score_pop_up.tscn" id="14_ivs40"]
+[ext_resource type="Texture2D" uid="uid://ertduu3mxftn" path="res://assets/arts/popup_green.png" id="14_yk2vr"]
+[ext_resource type="Theme" uid="uid://cdb8jygd0drsd" path="res://assets/themes/theme.tres" id="17_di17f"]
+[ext_resource type="PackedScene" uid="uid://csfha2vec5jgj" path="res://scenes/action_button/action_button.tscn" id="17_dwfit"]
+[ext_resource type="PackedScene" uid="uid://dgc64vr8hmph0" path="res://scenes/background_layer/BackgroundLayer.tscn" id="17_rii4m"]
+[ext_resource type="Script" uid="uid://d0fols2ir2oui" path="res://scenes/ScoreReplayController/replay_sfx_player.gd" id="19_2m6ir"]
+[ext_resource type="Resource" uid="uid://bdb67p1fnw71n" path="res://data/configs/score_replay_profile.tres" id="19_eplap"]
+[ext_resource type="AudioStream" uid="uid://dsjtqdsjkdq7k" path="res://assets/audio/sfx/unclick1.wav" id="21_gtmlv"]
+[ext_resource type="AudioStream" uid="uid://bl0lmh2w1re6w" path="res://assets/audio/sfx/unclick2.wav" id="22_b5u8m"]
+[ext_resource type="AudioStream" uid="uid://dhkrkdm1a82n1" path="res://assets/audio/sfx/unclick3.wav" id="23_1reu8"]
+[ext_resource type="AudioStream" uid="uid://ccbyabj0yrix7" path="res://assets/audio/sfx/unclick4.wav" id="24_rxnmo"]
+
+[node name="Game" type="Node2D" unique_id=637674722]
+script = ExtResource("1_lyhax")
+draw_count = 20
+
+[node name="ScoreEngine" parent="." unique_id=1510214817 instance=ExtResource("2_pmcmx")]
+
+[node name="DeckManager" type="Node" parent="." unique_id=228071168]
+script = ExtResource("5_qf6a8")
+deck_config = ExtResource("6_365ku")
+
+[node name="StatsTracker" type="Node" parent="." unique_id=985099077]
+script = ExtResource("5_jyl5g")
+
+[node name="ScoreSlotManager" type="Node2D" parent="." unique_id=572569157]
+script = ExtResource("7_qf6a8")
+slot_scene = ExtResource("9_56wml")
+
+[node name="ScoreAnchor" type="Node2D" parent="ScoreSlotManager" unique_id=32507866]
+position = Vector2(250, 61)
+
+[node name="HandSlotManager" type="Node2D" parent="." unique_id=1603229704]
+script = ExtResource("6_wnrko")
+slot_scene = ExtResource("7_56wml")
+cols = 5
+
+[node name="HandAnchor" type="Node2D" parent="HandSlotManager" unique_id=57624307]
+position = Vector2(371, 200)
+
+[node name="TileManager" type="Node2D" parent="." unique_id=54783344]
+script = ExtResource("2_365ku")
+tile_scene = ExtResource("3_gg4pt")
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=1076564149]
+
+[node name="InfoLabel" type="Label" parent="UI" unique_id=1702054133]
+offset_left = 16.0
+offset_top = 18.0
+offset_right = 77.0
+offset_bottom = 41.0
+theme_override_fonts/font = ExtResource("10_56wml")
+text = "test test"
+
+[node name="EquippedPanel" type="Panel" parent="UI" unique_id=1921956887]
+offset_left = -9.0
+offset_top = 91.0
+offset_right = 240.0
+offset_bottom = 301.0
+mouse_filter = 2
+theme = ExtResource("17_di17f")
+
+[node name="EquippedPassivesPanel" parent="UI/EquippedPanel" unique_id=622312282 instance=ExtResource("12_7cwnf")]
+position = Vector2(124, 109)
+
+[node name="Label" type="Label" parent="UI/EquippedPanel" unique_id=1017171762]
+layout_mode = 0
+offset_left = 89.0
+offset_top = 7.0
+offset_right = 159.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+text = "Upgrades"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="UIPanel" type="Panel" parent="UI" unique_id=1383132385]
+offset_left = 503.0
+offset_top = 21.0
+offset_right = 648.0
+offset_bottom = 301.0
+theme = ExtResource("17_di17f")
+
+[node name="HUD" type="VBoxContainer" parent="UI" unique_id=1679565384]
+offset_left = 523.0
+offset_top = 117.0
+offset_right = 629.0
+offset_bottom = 283.0
+size_flags_horizontal = 0
+
+[node name="SubmitButton" parent="UI/HUD" unique_id=1178476234 instance=ExtResource("17_dwfit")]
+layout_mode = 2
+size_flags_vertical = 3
+theme = ExtResource("17_di17f")
+theme_type_variation = &"ButtonRed"
+title = "Submit"
+
+[node name="DiscardButton" parent="UI/HUD" unique_id=1415206935 instance=ExtResource("17_dwfit")]
+layout_mode = 2
+size_flags_vertical = 3
+theme = ExtResource("17_di17f")
+theme_type_variation = &"ButtonBlue"
+title = "Discard"
+
+[node name="ReturnAllButton" type="Button" parent="UI/HUD" unique_id=1998686387]
+layout_mode = 2
+theme = ExtResource("17_di17f")
+theme_type_variation = &"ButtonYellow"
+text = "Return"
+
+[node name="Popups" type="Node2D" parent="UI" unique_id=1875248379]
+
+[node name="ScoreLabel" type="Label" parent="UI" unique_id=1165866132]
+offset_left = 523.0
+offset_top = 68.0
+offset_right = 629.0
+offset_bottom = 108.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("10_56wml")
+text = "/30"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RunningTotal" type="Node2D" parent="UI" unique_id=1243113535]
+position = Vector2(0, -56)
+
+[node name="BG" type="Sprite2D" parent="UI/RunningTotal" unique_id=624735606]
+position = Vector2(583, 107)
+texture = ExtResource("14_yk2vr")
+
+[node name="SumLabel" type="RichTextLabel" parent="UI/RunningTotal" unique_id=483240339]
+offset_left = 551.0
+offset_top = 91.0
+offset_right = 615.0
+offset_bottom = 123.0
+theme_override_colors/default_color = Color(1, 1, 1, 1)
+theme_override_fonts/normal_font = ExtResource("10_56wml")
+theme_override_font_sizes/normal_font_size = 20
+theme_override_font_sizes/bold_font_size = 20
+theme_override_font_sizes/bold_italics_font_size = 20
+theme_override_font_sizes/italics_font_size = 20
+theme_override_font_sizes/mono_font_size = 20
+bbcode_enabled = true
+text = "+30"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ScoreReplayController" type="Node" parent="UI" unique_id=933564537]
+script = ExtResource("13_yilvo")
+pop_up_scene = ExtResource("14_ivs40")
+replay_profile = ExtResource("19_eplap")
+popups_root_path = NodePath("../Popups")
+running_sum_hud_path = NodePath("../RunningTotal")
+sfx_player_path = NodePath("ReplaySFXPlayer")
+
+[node name="ReplaySFXPlayer" type="Node" parent="UI/ScoreReplayController" unique_id=965857214]
+script = ExtResource("19_2m6ir")
+streams = Array[AudioStream]([ExtResource("21_gtmlv"), ExtResource("22_b5u8m"), ExtResource("23_1reu8"), ExtResource("24_rxnmo")])
+
+[node name="BackgroundLayer" parent="." unique_id=1851321221 instance=ExtResource("17_rii4m")]
+
+[connection signal="pressed" from="UI/HUD/SubmitButton" to="." method="_on_submit_pressed"]
+[connection signal="pressed" from="UI/HUD/DiscardButton" to="." method="_on_discard_pressed"]
+[connection signal="pressed" from="UI/HUD/ReturnAllButton" to="." method="_on_return_all_pressed"]

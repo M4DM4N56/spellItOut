@@ -1,0 +1,25 @@
++------------ Beta 0.4 CHANGELOG ------------+
+
+
+Gameplay Changes ---------------------------------------------------
+
+- changed the scoring row to only have 10 tiles (11 -> 10)
+- retextured all tile and slot sprites
+- added an animated background to the round screen
+
+
+
+Technical Changes --------------------------------------------------
+
+- 
+
+
+
+Bugfixes -----------------------------------------------------------
+
+- As of Beta 0.3, the "Plastic Es" deck fixing upgrade did not give any visual feedback when it was selected
+
+
+
+What Needs to be Done ----------------------------------------------
+(what to expect in 0.5 and 0.6)

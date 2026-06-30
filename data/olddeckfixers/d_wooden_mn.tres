@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://b2buehtqcpagf"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_7knbd"]
+[ext_resource type="Script" uid="uid://dfa61gocieot4" path="res://scripts/upgrades/effects/effect_set_letter_tags.gd" id="2_5ffm3"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="3_isse3"]
+
+[sub_resource type="Resource" id="Resource_oub24"]
+script = ExtResource("2_5ffm3")
+letter = "M"
+tag = "wooden"
+metadata/_custom_type_script = "uid://dfa61gocieot4"
+
+[sub_resource type="Resource" id="Resource_7uduj"]
+script = ExtResource("2_5ffm3")
+letter = "N"
+tag = "wooden"
+metadata/_custom_type_script = "uid://dfa61gocieot4"
+
+[resource]
+script = ExtResource("3_isse3")
+id = "wooden_mn"
+title = "Wooden MN"
+description = "Turn all M and N tiles wooden
+Wooden Tiles score x1.75 when used in a word."
+kind = 1
+effects = Array[ExtResource("1_7knbd")]([SubResource("Resource_oub24"), SubResource("Resource_7uduj")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

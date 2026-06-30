@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dn1hmbkdkv8p5"]
+
+[ext_resource type="Script" uid="uid://cm50ngvalr0ui" path="res://scripts/scoring/score_engine.gd" id="1_8sxe7"]
+[ext_resource type="Resource" uid="uid://88q6xlkcsjvb" path="res://data/configs/word_length_bonuses.tres" id="2_3daeb"]
+[ext_resource type="Resource" uid="uid://d0weh4xikwox4" path="res://data/configs/score_rules_config.tres" id="3_m6ouo"]
+
+[node name="ScoreEngine" type="Node" unique_id=1510214817]
+script = ExtResource("1_8sxe7")
+word_length_bonus = ExtResource("2_3daeb")
+rules = ExtResource("3_m6ouo")

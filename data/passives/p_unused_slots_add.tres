@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://crt47plel8lou"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_okvnk"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_spq2d"]
+[ext_resource type="Script" uid="uid://drikpr5qpr35d" path="res://scripts/upgrades/passive_condition.gd" id="2_tyvy8"]
+[ext_resource type="Script" uid="uid://nrkjnn4ti51t" path="res://scripts/upgrades/passive_effect.gd" id="3_abai6"]
+[ext_resource type="Script" uid="uid://b1x3l2vwglkho" path="res://scripts/passives/effects/eff_add_per_unused_score_slot.gd" id="4_d2jat"]
+[ext_resource type="Script" uid="uid://btk8y63doeisp" path="res://scripts/upgrades/rule_conditional.gd" id="5_eq483"]
+[ext_resource type="Script" uid="uid://ocl2j7aqlaf6" path="res://scripts/upgrades/effects/effect_add_passive_rule.gd" id="6_k5rwa"]
+
+[sub_resource type="Resource" id="Resource_71yxb"]
+script = ExtResource("4_d2jat")
+metadata/_custom_type_script = "uid://b1x3l2vwglkho"
+
+[sub_resource type="Resource" id="Resource_lh4rh"]
+script = ExtResource("5_eq483")
+effects = Array[ExtResource("3_abai6")]([SubResource("Resource_71yxb")])
+id = "p_unused_slots_add"
+display_name = "Vacancies"
+description = "For every unused letter slot in the scoring word, +5"
+hook = 0
+metadata/_custom_type_script = "uid://btk8y63doeisp"
+
+[sub_resource type="Resource" id="Resource_1h1jl"]
+script = ExtResource("6_k5rwa")
+rule = SubResource("Resource_lh4rh")
+metadata/_custom_type_script = "uid://ocl2j7aqlaf6"
+
+[resource]
+script = ExtResource("2_spq2d")
+id = "p_unused_slots_add"
+title = "Vacancies"
+description = "For every unused letter slot in the scoring word, +5"
+effects = Array[ExtResource("1_okvnk")]([SubResource("Resource_1h1jl")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

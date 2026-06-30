@@ -1,0 +1,73 @@
+[gd_scene format=3 uid="uid://cgiky06h52ltl"]
+
+[ext_resource type="Script" uid="uid://bt12p6eavsxwe" path="res://scenes/tile/tile.gd" id="1_jy7pm"]
+[ext_resource type="FontFile" uid="uid://chepr2mcqsxg4" path="res://arts/fonts/Lato-Bold.ttf" id="3_4wt3o"]
+[ext_resource type="Texture2D" uid="uid://c1thg4xwnf4l3" path="res://arts/assets/tile_wooden.png" id="3_fmhx3"]
+[ext_resource type="Texture2D" uid="uid://bp7hbxm3v8235" path="res://arts/assets/tile_plastic.png" id="4_dgtya"]
+[ext_resource type="Texture2D" uid="uid://26jeeep6efs1" path="res://arts/assets/tile_paper.png" id="5_dgtya"]
+[ext_resource type="Texture2D" uid="uid://wxkjdbjeosnm" path="res://arts/assets/tile_steel.png" id="5_fmhx3"]
+[ext_resource type="Texture2D" uid="uid://byivtgdscytnu" path="res://arts/assets/tile_plain.png" id="7_fmhx3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vx4y2"]
+size = Vector2(40, 40)
+
+[node name="Tile" type="Node2D" unique_id=1313405028]
+z_index = 10
+scale = Vector2(1.1, 1.1)
+script = ExtResource("1_jy7pm")
+tex_plain = ExtResource("7_fmhx3")
+tex_wooden = ExtResource("3_fmhx3")
+tex_plastic = ExtResource("4_dgtya")
+tex_steel = ExtResource("5_fmhx3")
+tex_paper = ExtResource("5_dgtya")
+
+[node name="Visual" type="Node2D" parent="." unique_id=9393475]
+
+[node name="tilesprite" type="Sprite2D" parent="Visual" unique_id=895580417]
+position = Vector2(7.1525574e-07, 0)
+texture = ExtResource("7_fmhx3")
+
+[node name="Text_Label" type="Label" parent="Visual" unique_id=1437110365]
+custom_minimum_size = Vector2(24, 24)
+offset_left = -20.0
+offset_top = -22.0
+offset_right = 20.0
+offset_bottom = 17.0
+theme_override_colors/font_color = Color(0.17254902, 0.11764706, 0.19215687, 1)
+theme_override_fonts/font = ExtResource("3_4wt3o")
+theme_override_font_sizes/font_size = 31
+text = "A"
+horizontal_alignment = 1
+vertical_alignment = 1
+max_lines_visible = 1
+
+[node name="Score_Label" type="Label" parent="Visual" unique_id=538649838]
+custom_minimum_size = Vector2(24, 24)
+anchors_preset = -1
+anchor_left = 0.89100003
+anchor_top = 0.95300007
+anchor_right = 0.89100003
+anchor_bottom = 0.95300007
+offset_left = -8.0
+offset_top = -4.0
+offset_right = 17.0
+offset_bottom = 20.0
+theme_override_colors/font_color = Color(0.17254902, 0.11764706, 0.19215687, 1)
+theme_override_fonts/font = ExtResource("3_4wt3o")
+theme_override_font_sizes/font_size = 8
+text = "1"
+horizontal_alignment = 2
+vertical_alignment = 1
+max_lines_visible = 1
+
+[node name="Hitbox" type="Area2D" parent="." unique_id=1288171234]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox" unique_id=1593960913]
+visible = false
+shape = SubResource("RectangleShape2D_vx4y2")
+
+[connection signal="area_entered" from="Hitbox" to="." method="_on_area_entered"]
+[connection signal="area_exited" from="Hitbox" to="." method="_on_area_exited"]
+[connection signal="input_event" from="Hitbox" to="." method="_on_hitbox_input_event"]
+[connection signal="mouse_entered" from="Hitbox" to="." method="_on_hitbox_mouse_entered"]
+[connection signal="mouse_exited" from="Hitbox" to="." method="_on_hitbox_mouse_exited"]

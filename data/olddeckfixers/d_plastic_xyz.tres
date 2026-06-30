@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://dpw43frhbk5iy"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_43fec"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_33tsa"]
+[ext_resource type="Script" uid="uid://dfa61gocieot4" path="res://scripts/upgrades/effects/effect_set_letter_tags.gd" id="2_b0hcc"]
+
+[sub_resource type="Resource" id="Resource_s08so"]
+script = ExtResource("2_b0hcc")
+letter = "X"
+metadata/_custom_type_script = "uid://dfa61gocieot4"
+
+[sub_resource type="Resource" id="Resource_4d82r"]
+script = ExtResource("2_b0hcc")
+letter = "Y"
+metadata/_custom_type_script = "uid://dfa61gocieot4"
+
+[sub_resource type="Resource" id="Resource_ihguj"]
+script = ExtResource("2_b0hcc")
+letter = "Z"
+metadata/_custom_type_script = "uid://dfa61gocieot4"
+
+[resource]
+script = ExtResource("2_33tsa")
+id = "d_plastic_xyz"
+title = "Plastic XYZ"
+description = "Turn all X, Y, and Z tiles plastic
+Plastic Tiles score x1.5 held in hand."
+kind = 1
+effects = Array[ExtResource("1_43fec")]([SubResource("Resource_s08so"), SubResource("Resource_4d82r"), SubResource("Resource_ihguj")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

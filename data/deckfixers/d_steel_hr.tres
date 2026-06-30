@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://dalhpsq7hcxrt"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_a08ru"]
+[ext_resource type="Script" uid="uid://dfa61gocieot4" path="res://scripts/upgrades/effects/effect_set_letter_tags.gd" id="2_e3oc0"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_spi4b"]
+
+[sub_resource type="Resource" id="Resource_ofrkm"]
+script = ExtResource("2_e3oc0")
+letter = "H"
+tag = "steel"
+metadata/_custom_type_script = "uid://dfa61gocieot4"
+
+[sub_resource type="Resource" id="Resource_1cnh2"]
+script = ExtResource("2_e3oc0")
+letter = "R"
+tag = "steel"
+metadata/_custom_type_script = "uid://dfa61gocieot4"
+
+[resource]
+script = ExtResource("2_spi4b")
+id = "d_steel_hr"
+title = "Steel HR"
+description = "Turn all H and R tiles steel
+
+Steel tiles get retriggered twice when scored"
+kind = 1
+effects = Array[ExtResource("1_a08ru")]([SubResource("Resource_ofrkm"), SubResource("Resource_1cnh2")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

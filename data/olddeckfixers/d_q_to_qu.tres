@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://l0w2in73vqri"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_fadsm"]
+[ext_resource type="Script" uid="uid://dcshbdqv0k22r" path="res://scripts/upgrades/effects/effect_replace_letter_text.gd" id="2_mkpwg"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_sb63e"]
+[ext_resource type="Resource" uid="uid://7b7uoy1g5sq1" path="res://data/tiles/definitions/Qu.tres" id="3_q0ccd"]
+
+[sub_resource type="Resource" id="Resource_exfth"]
+script = ExtResource("2_mkpwg")
+to_tile_data = ExtResource("3_q0ccd")
+metadata/_custom_type_script = "uid://dcshbdqv0k22r"
+
+[resource]
+script = ExtResource("2_sb63e")
+id = "d_q_to_qu"
+title = "Q to Qu"
+description = "Turns all Q tiles into Qu tiles."
+kind = 1
+effects = Array[ExtResource("1_fadsm")]([SubResource("Resource_exfth")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

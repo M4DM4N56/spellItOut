@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://r0ds5dwsvutq"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_mo3cs"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_3iaep"]
+[ext_resource type="Script" uid="uid://deosmsri65ouj" path="res://scripts/passives/rules/rule_add_from_leftover_hands.gd" id="2_cd2v0"]
+[ext_resource type="Script" uid="uid://ocl2j7aqlaf6" path="res://scripts/upgrades/effects/effect_add_passive_rule.gd" id="3_roea3"]
+
+[sub_resource type="Resource" id="Resource_p07s5"]
+script = ExtResource("2_cd2v0")
+id = "p_add_leftover_hands"
+display_name = "Leftovers"
+description = "Score +1 for every unused hand this run."
+metadata/_custom_type_script = "uid://deosmsri65ouj"
+
+[sub_resource type="Resource" id="Resource_l5d36"]
+script = ExtResource("3_roea3")
+rule = SubResource("Resource_p07s5")
+metadata/_custom_type_script = "uid://ocl2j7aqlaf6"
+
+[resource]
+script = ExtResource("2_3iaep")
+id = "p_add_leftover_hands"
+title = "Leftovers"
+description = "Score +1 for every unused hand this run."
+effects = Array[ExtResource("1_mo3cs")]([SubResource("Resource_l5d36")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

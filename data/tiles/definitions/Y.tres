@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Tile_Data" load_steps=2 format=3 uid="uid://dere8jcjiivri"]
+
+[ext_resource type="Script" uid="uid://hu7ruem7bqtm" path="res://data/tiles/tile_data.gd" id="1_65joq"]
+
+[resource]
+script = ExtResource("1_65joq")
+text = "Y"
+base_score = 4
+tags = Array[String](["vowel", "consonant"])
+metadata/_custom_type_script = "uid://hu7ruem7bqtm"

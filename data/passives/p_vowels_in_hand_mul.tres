@@ -1,0 +1,40 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://c6y6brlfx35hr"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_h40f3"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_6boip"]
+[ext_resource type="Script" uid="uid://drikpr5qpr35d" path="res://scripts/upgrades/passive_condition.gd" id="2_ncob4"]
+[ext_resource type="Script" uid="uid://bak3iob323i8r" path="res://scripts/passives/conditions/cond_hand_total_vowels_equals.gd" id="3_shkcc"]
+[ext_resource type="Script" uid="uid://nrkjnn4ti51t" path="res://scripts/upgrades/passive_effect.gd" id="4_fm3fq"]
+[ext_resource type="Script" uid="uid://h0c244sf5chl" path="res://scripts/passives/effects/eff_mul_const.gd" id="5_rbbww"]
+[ext_resource type="Script" uid="uid://btk8y63doeisp" path="res://scripts/upgrades/rule_conditional.gd" id="6_5syaj"]
+[ext_resource type="Script" uid="uid://ocl2j7aqlaf6" path="res://scripts/upgrades/effects/effect_add_passive_rule.gd" id="7_q8yn8"]
+
+[sub_resource type="Resource" id="Resource_53d8o"]
+script = ExtResource("3_shkcc")
+metadata/_custom_type_script = "uid://bak3iob323i8r"
+
+[sub_resource type="Resource" id="Resource_y64wa"]
+script = ExtResource("5_rbbww")
+metadata/_custom_type_script = "uid://h0c244sf5chl"
+
+[sub_resource type="Resource" id="Resource_f5qhn"]
+script = ExtResource("6_5syaj")
+conditions = Array[ExtResource("2_ncob4")]([SubResource("Resource_53d8o")])
+effects = Array[ExtResource("4_fm3fq")]([SubResource("Resource_y64wa")])
+id = "p_vowels_in_hand_mul"
+display_name = "Selective"
+description = "If exactly 3 vowels are held in hand, score x2"
+metadata/_custom_type_script = "uid://btk8y63doeisp"
+
+[sub_resource type="Resource" id="Resource_y7eeu"]
+script = ExtResource("7_q8yn8")
+rule = SubResource("Resource_f5qhn")
+metadata/_custom_type_script = "uid://ocl2j7aqlaf6"
+
+[resource]
+script = ExtResource("2_6boip")
+id = "p_vowels_in_hand_mul"
+title = "Selective"
+description = "If exactly 3 vowels are held in hand, score x2"
+effects = Array[ExtResource("1_h40f3")]([SubResource("Resource_y7eeu")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

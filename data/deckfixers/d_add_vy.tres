@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://dcxd3fs473vwb"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_i24fs"]
+[ext_resource type="Script" uid="uid://d1l0vekmf34re" path="res://scripts/upgrades/effects/effect_adjust_letter_count.gd" id="2_sf1ax"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_xxc4k"]
+
+[sub_resource type="Resource" id="Resource_j8oa7"]
+script = ExtResource("2_sf1ax")
+letter = "V"
+delta = 2
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[sub_resource type="Resource" id="Resource_bvoqo"]
+script = ExtResource("2_sf1ax")
+letter = "Y"
+delta = 2
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[resource]
+script = ExtResource("2_xxc4k")
+id = "d_add_vy"
+title = "Add 2 VY"
+description = "Add +2 V tiles and +2 Y tiles to your deck"
+kind = 1
+effects = Array[ExtResource("1_i24fs")]([SubResource("Resource_j8oa7"), SubResource("Resource_bvoqo")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

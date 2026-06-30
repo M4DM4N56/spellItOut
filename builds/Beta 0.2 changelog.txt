@@ -1,0 +1,19 @@
++------------ Beta 0.2 CHANGELOG ------------+
+
+
+Gameplay Changes
+
+- tooltips have been reformatted to look prettier and more digestible
+- that's it lmao
+
+
+Technical Changes
+
+- refactored tooltip formatting script to allow for more flexible and maintainable tooltip customization
+
+
+
+Bugfixes
+
+- Beta 0.1 export did not come packaged with the holy dictionary (words.txt) which holds all valid words
+- Beta 0.1 allowed players to use up their hands on invalid submissions

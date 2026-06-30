@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://7l8jdecdtaaw"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_e7a08"]
+[ext_resource type="Script" uid="uid://dfa61gocieot4" path="res://scripts/upgrades/effects/effect_set_letter_tags.gd" id="2_tje11"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="3_75ye0"]
+
+[sub_resource type="Resource" id="Resource_wr3o8"]
+script = ExtResource("2_tje11")
+letter = "M"
+tag = "paper"
+metadata/_custom_type_script = "uid://dfa61gocieot4"
+
+[sub_resource type="Resource" id="Resource_ea0wc"]
+script = ExtResource("2_tje11")
+letter = "S"
+tag = "paper"
+metadata/_custom_type_script = "uid://dfa61gocieot4"
+
+[resource]
+script = ExtResource("3_75ye0")
+id = "d_paper_ms"
+title = "Paper MS"
+description = "Turn all S and M tiles paper
+
+Paper tiles score an additional +14 points"
+kind = 1
+effects = Array[ExtResource("1_e7a08")]([SubResource("Resource_wr3o8"), SubResource("Resource_ea0wc")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

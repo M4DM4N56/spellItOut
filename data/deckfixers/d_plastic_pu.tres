@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://rwn570h4yxfq"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_7mskh"]
+[ext_resource type="Script" uid="uid://dfa61gocieot4" path="res://scripts/upgrades/effects/effect_set_letter_tags.gd" id="2_4cqja"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_xhfpj"]
+
+[sub_resource type="Resource" id="Resource_q17mm"]
+script = ExtResource("2_4cqja")
+letter = "P"
+metadata/_custom_type_script = "uid://dfa61gocieot4"
+
+[sub_resource type="Resource" id="Resource_efnku"]
+script = ExtResource("2_4cqja")
+letter = "U"
+metadata/_custom_type_script = "uid://dfa61gocieot4"
+
+[resource]
+script = ExtResource("2_xhfpj")
+id = "d_plastic_pu"
+title = "Plastic PU"
+description = "Turn all P and U tiles plastic
+
+Plastic tiles score x1.25 points when held in hand"
+kind = 1
+effects = Array[ExtResource("1_7mskh")]([SubResource("Resource_q17mm"), SubResource("Resource_efnku")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://bl51bokgvuj23"]
+
+[ext_resource type="Script" uid="uid://c6brrp1jwsqxh" path="res://scenes/game_flow/game_flow.gd" id="1_odvnc"]
+[ext_resource type="PackedScene" uid="uid://cc5l5b6nfpeqy" path="res://scenes/screens/start_screen/StartScreen.tscn" id="2_nbdnm"]
+[ext_resource type="PackedScene" uid="uid://i71ln27jrog4" path="res://scenes/screens/game_screen/Game.tscn" id="2_onfuc"]
+[ext_resource type="Resource" uid="uid://bqlp5attjemdn" path="res://data/configs/threshold_config.tres" id="2_wdem7"]
+[ext_resource type="Resource" uid="uid://dmb0rlvc566q2" path="res://data/configs/default_deck.tres" id="4_odvnc"]
+[ext_resource type="PackedScene" uid="uid://ugo2aoqbbepi" path="res://scenes/screens/shop_screen/Shop.tscn" id="4_onfuc"]
+
+[node name="GameFlow" type="Node" unique_id=2128257291]
+script = ExtResource("1_odvnc")
+threshold_config = ExtResource("2_wdem7")
+start_scene = ExtResource("2_nbdnm")
+game_scene = ExtResource("2_onfuc")
+shop_scene = ExtResource("4_onfuc")
+default_deck = ExtResource("4_odvnc")
+enable_debug_passives = true
+enable_debug_deck_effects = true

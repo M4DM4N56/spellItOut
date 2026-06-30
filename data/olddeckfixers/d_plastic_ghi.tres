@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://bxx8fyuql12fs"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_atmsm"]
+[ext_resource type="Script" uid="uid://dfa61gocieot4" path="res://scripts/upgrades/effects/effect_set_letter_tags.gd" id="2_0m41p"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_66s6m"]
+
+[sub_resource type="Resource" id="Resource_xvhq1"]
+script = ExtResource("2_0m41p")
+letter = "G"
+metadata/_custom_type_script = "uid://dfa61gocieot4"
+
+[sub_resource type="Resource" id="Resource_40mn7"]
+script = ExtResource("2_0m41p")
+letter = "H"
+metadata/_custom_type_script = "uid://dfa61gocieot4"
+
+[sub_resource type="Resource" id="Resource_tuldp"]
+script = ExtResource("2_0m41p")
+letter = "I"
+metadata/_custom_type_script = "uid://dfa61gocieot4"
+
+[resource]
+script = ExtResource("2_66s6m")
+id = "d_plastic_ghi"
+title = "Plastic GHI"
+description = "Turn all G, H, and I tiles plastic
+Plastic Tiles score x1.5 held in hand."
+kind = 1
+effects = Array[ExtResource("1_atmsm")]([SubResource("Resource_xvhq1"), SubResource("Resource_40mn7"), SubResource("Resource_tuldp")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

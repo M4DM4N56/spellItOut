@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://cmbpghmg2vdyl"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_mipdi"]
+[ext_resource type="Script" uid="uid://dfa61gocieot4" path="res://scripts/upgrades/effects/effect_set_letter_tags.gd" id="2_h1qvt"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_hx0ah"]
+
+[sub_resource type="Resource" id="Resource_80s5y"]
+script = ExtResource("2_h1qvt")
+letter = "O"
+tag = "paper"
+metadata/_custom_type_script = "uid://dfa61gocieot4"
+
+[sub_resource type="Resource" id="Resource_1v27y"]
+script = ExtResource("2_h1qvt")
+letter = "P"
+tag = "paper"
+metadata/_custom_type_script = "uid://dfa61gocieot4"
+
+[resource]
+script = ExtResource("2_hx0ah")
+id = "d_paper_op"
+title = "Paper OP"
+description = "Turn all O and P tiles paper
+
+Paper tiles score an additional +14 points"
+kind = 1
+effects = Array[ExtResource("1_mipdi")]([SubResource("Resource_80s5y"), SubResource("Resource_1v27y")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

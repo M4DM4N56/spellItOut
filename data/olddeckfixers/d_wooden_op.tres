@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://dm27rchw5sxuv"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_vwgen"]
+[ext_resource type="Script" uid="uid://dfa61gocieot4" path="res://scripts/upgrades/effects/effect_set_letter_tags.gd" id="2_28opk"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_oj8tl"]
+
+[sub_resource type="Resource" id="Resource_p30ti"]
+script = ExtResource("2_28opk")
+letter = "O"
+tag = "wooden"
+metadata/_custom_type_script = "uid://dfa61gocieot4"
+
+[sub_resource type="Resource" id="Resource_f74ri"]
+script = ExtResource("2_28opk")
+letter = "P"
+tag = "wooden"
+metadata/_custom_type_script = "uid://dfa61gocieot4"
+
+[resource]
+script = ExtResource("2_oj8tl")
+id = "d_wooden_op"
+title = "Wooden OP"
+description = "Turn all O and P tiles wooden
+Wooden Tiles score x1.75 when used in a word."
+kind = 1
+effects = Array[ExtResource("1_vwgen")]([SubResource("Resource_p30ti"), SubResource("Resource_f74ri")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

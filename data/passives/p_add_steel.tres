@@ -1,0 +1,43 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://bvofeb3yn3p7a"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_d2k5l"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_28jpq"]
+[ext_resource type="Script" uid="uid://drikpr5qpr35d" path="res://scripts/upgrades/passive_condition.gd" id="2_vgxa8"]
+[ext_resource type="Script" uid="uid://20onkpt6ylj6" path="res://scripts/passives/conditions/cond_tile_has_tag.gd" id="3_jb4ke"]
+[ext_resource type="Script" uid="uid://nrkjnn4ti51t" path="res://scripts/upgrades/passive_effect.gd" id="4_788av"]
+[ext_resource type="Script" uid="uid://s07kdho5u788" path="res://scripts/passives/effects/eff_add_const.gd" id="5_rgqeg"]
+[ext_resource type="Script" uid="uid://btk8y63doeisp" path="res://scripts/upgrades/rule_conditional.gd" id="6_iog0f"]
+[ext_resource type="Script" uid="uid://ocl2j7aqlaf6" path="res://scripts/upgrades/effects/effect_add_passive_rule.gd" id="7_hu1th"]
+
+[sub_resource type="Resource" id="Resource_x88ol"]
+script = ExtResource("3_jb4ke")
+tag = "steel"
+metadata/_custom_type_script = "uid://20onkpt6ylj6"
+
+[sub_resource type="Resource" id="Resource_1iq66"]
+script = ExtResource("5_rgqeg")
+amount = 8
+metadata/_custom_type_script = "uid://s07kdho5u788"
+
+[sub_resource type="Resource" id="Resource_fkybr"]
+script = ExtResource("6_iog0f")
+conditions = Array[ExtResource("2_vgxa8")]([SubResource("Resource_x88ol")])
+effects = Array[ExtResource("4_788av")]([SubResource("Resource_1iq66")])
+id = "p_add_steel"
+display_name = "Density"
+description = "Steel tiles score an additional +8"
+hook = 1
+metadata/_custom_type_script = "uid://btk8y63doeisp"
+
+[sub_resource type="Resource" id="Resource_ssrxp"]
+script = ExtResource("7_hu1th")
+rule = SubResource("Resource_fkybr")
+metadata/_custom_type_script = "uid://ocl2j7aqlaf6"
+
+[resource]
+script = ExtResource("2_28jpq")
+id = "p_add_steel"
+title = "Density"
+description = "Steel tiles score an additional +8"
+effects = Array[ExtResource("1_d2k5l")]([SubResource("Resource_ssrxp")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

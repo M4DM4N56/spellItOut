@@ -1,0 +1,39 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://vgp0u81adj22"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_6vic6"]
+[ext_resource type="Script" uid="uid://d1l0vekmf34re" path="res://scripts/upgrades/effects/effect_adjust_letter_count.gd" id="2_0yn2t"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_46wlv"]
+
+[sub_resource type="Resource" id="Resource_lvj64"]
+script = ExtResource("2_0yn2t")
+letter = "W"
+delta = 2
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[sub_resource type="Resource" id="Resource_s6b3a"]
+script = ExtResource("2_0yn2t")
+letter = "X"
+delta = 2
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[sub_resource type="Resource" id="Resource_rroh6"]
+script = ExtResource("2_0yn2t")
+letter = "Y"
+delta = 2
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[sub_resource type="Resource" id="Resource_b2kvt"]
+script = ExtResource("2_0yn2t")
+letter = "Z"
+delta = 2
+metadata/_custom_type_script = "uid://d1l0vekmf34re"
+
+[resource]
+script = ExtResource("2_46wlv")
+id = "d_more_wxyz"
+title = "More WXYZ"
+description = "Add two W, X, Y, Z tiles to your deck."
+kind = 1
+repeatable = true
+effects = Array[ExtResource("1_6vic6")]([SubResource("Resource_lvj64"), SubResource("Resource_s6b3a"), SubResource("Resource_rroh6"), SubResource("Resource_b2kvt")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

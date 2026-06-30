@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="Score_Rules_Config" format=3 uid="uid://d0weh4xikwox4"]
+
+[ext_resource type="Script" uid="uid://drhet2eqwu0tg" path="res://scripts/scoring/score_rules_config.gd" id="1_bnb5s"]
+
+[resource]
+script = ExtResource("1_bnb5s")
+metadata/_custom_type_script = "uid://drhet2eqwu0tg"

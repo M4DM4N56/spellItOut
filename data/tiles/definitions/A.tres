@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="Tile_Data" load_steps=2 format=3 uid="uid://b0t7xhih0ncpj"]
+
+[ext_resource type="Script" uid="uid://hu7ruem7bqtm" path="res://data/tiles/tile_data.gd" id="1_dtca0"]
+
+[resource]
+script = ExtResource("1_dtca0")
+tags = Array[String](["vowel"])

@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://du65l2b0xfeq1"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_v0k3n"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_5mf1a"]
+[ext_resource type="Script" uid="uid://dfa61gocieot4" path="res://scripts/upgrades/effects/effect_set_letter_tags.gd" id="2_qhe2c"]
+
+[sub_resource type="Resource" id="Resource_cdnxm"]
+script = ExtResource("2_qhe2c")
+letter = "F"
+metadata/_custom_type_script = "uid://dfa61gocieot4"
+
+[sub_resource type="Resource" id="Resource_r7kwc"]
+script = ExtResource("2_qhe2c")
+letter = "W"
+metadata/_custom_type_script = "uid://dfa61gocieot4"
+
+[resource]
+script = ExtResource("2_5mf1a")
+id = "d_plastic_fw"
+title = "Plastic FW"
+description = "Turn all F and W tiles plastic
+
+Plastic tiles score x1.25 points when held in hand"
+kind = 1
+effects = Array[ExtResource("1_v0k3n")]([SubResource("Resource_cdnxm"), SubResource("Resource_r7kwc")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"

@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="Upgrade_Data" format=3 uid="uid://dlfxy2eqllenk"]
+
+[ext_resource type="Script" uid="uid://br4u6ft6fhct" path="res://scripts/upgrades/upgrade_effect.gd" id="1_sj7yv"]
+[ext_resource type="Script" uid="uid://cymlphrgi1vm5" path="res://scripts/passives/rules/rule_add_from_leftover_discards.gd" id="2_cv4tr"]
+[ext_resource type="Script" uid="uid://bpytxqxin8a53" path="res://scripts/upgrades/upgrade_data.gd" id="2_o1vu3"]
+[ext_resource type="Script" uid="uid://ocl2j7aqlaf6" path="res://scripts/upgrades/effects/effect_add_passive_rule.gd" id="3_e5c0o"]
+
+[sub_resource type="Resource" id="Resource_e5c0o"]
+script = ExtResource("2_cv4tr")
+id = "p_add_leftover_discards"
+display_name = "Resourceful"
+description = "Score +1 for every unused discard this run."
+metadata/_custom_type_script = "uid://cymlphrgi1vm5"
+
+[sub_resource type="Resource" id="Resource_hpuj1"]
+script = ExtResource("3_e5c0o")
+rule = SubResource("Resource_e5c0o")
+metadata/_custom_type_script = "uid://ocl2j7aqlaf6"
+
+[resource]
+script = ExtResource("2_o1vu3")
+id = "p_add_leftover_discards"
+title = "Resourceful"
+description = "Score +1 for every unused discard this run."
+effects = Array[ExtResource("1_sj7yv")]([SubResource("Resource_hpuj1")])
+metadata/_custom_type_script = "uid://bpytxqxin8a53"
